@@ -1,7 +1,7 @@
 {
   "version": 1,
   "lang": "fr",
-  "fps": 24,
+  "fps": 30,
   "days": {
     "A": [
       "F1",
@@ -37,11 +37,11 @@
       "title": "Presse à cuisses",
       "group": "Quadriceps et fessiers",
       "camera": [
-        -0.18,
-        0.72,
-        1.88,
+        -0.066,
+        0.675,
+        1.696,
         12,
-        10
+        9
       ],
       "action": "Repousse la plateforme en gardant les talons en appui.",
       "back": "Replie les jambes sans décoller le bassin.",
@@ -50,7 +50,7 @@
       "description": "Fléchis puis pousse, genoux dans la direction des orteils.",
       "error": "Bassin qui se décolle",
       "fix": "Descends moins bas et revois le dossier.",
-      "duration": 6.5,
+      "duration": 10,
       "sessions": [
         "A",
         "C"
@@ -68,7 +68,7 @@
           "image": "etapes/F1/1.webp"
         },
         {
-          "time": 0.11,
+          "time": 0.18,
           "at": 0.48,
           "label": "Poussée",
           "text": "Repousse la plateforme en gardant les talons en appui.",
@@ -76,7 +76,7 @@
           "image": "etapes/F1/2.webp"
         },
         {
-          "time": 0.55,
+          "time": 0.57,
           "at": 0.97,
           "label": "Retour",
           "text": "Replie les jambes sans décoller le bassin.",
@@ -100,11 +100,11 @@
       "title": "Chest press guidée",
       "group": "Pectoraux",
       "camera": [
-        0.1,
-        0.92,
-        2.25,
-        28,
-        13
+        0.104,
+        0.796,
+        1.91,
+        17,
+        8
       ],
       "action": "Pousse les poignées, poignets alignés.",
       "back": "Freine le retour sans forcer les coudes en arrière.",
@@ -113,7 +113,7 @@
       "description": "Pousse dans l’axe des avant-bras puis freine le retour.",
       "error": "Dos qui quitte le siège",
       "fix": "Réduis la charge et garde le dos soutenu.",
-      "duration": 6.5,
+      "duration": 10,
       "sessions": [
         "A",
         "B",
@@ -132,7 +132,7 @@
           "image": "etapes/F2/1.webp"
         },
         {
-          "time": 0.11,
+          "time": 0.18,
           "at": 0.48,
           "label": "Poussée",
           "text": "Pousse les poignées, poignets alignés.",
@@ -140,7 +140,7 @@
           "image": "etapes/F2/2.webp"
         },
         {
-          "time": 0.55,
+          "time": 0.57,
           "at": 0.97,
           "label": "Retour",
           "text": "Freine le retour sans forcer les coudes en arrière.",
@@ -177,7 +177,7 @@
       "description": "Tire devant vers le haut du thorax puis laisse remonter les bras lentement.",
       "error": "Tu te balances",
       "fix": "Allège. Ne tire pas derrière la nuque.",
-      "duration": 6.5,
+      "duration": 10,
       "sessions": [
         "A",
         "C"
@@ -195,7 +195,7 @@
           "image": "etapes/F3/1.webp"
         },
         {
-          "time": 0.11,
+          "time": 0.18,
           "at": 0.48,
           "label": "Tirage",
           "text": "Amène la barre devant toi, vers le haut du thorax.",
@@ -203,7 +203,7 @@
           "image": "etapes/F3/2.webp"
         },
         {
-          "time": 0.55,
+          "time": 0.57,
           "at": 0.97,
           "label": "Retour",
           "text": "Accompagne la remontée, sans te balancer.",
@@ -240,7 +240,7 @@
       "description": "Plie les genoux puis contrôle le retour.",
       "error": "Bassin qui monte",
       "fix": "Vérifie le maintien des cuisses.",
-      "duration": 6.5,
+      "duration": 10,
       "sessions": [
         "A",
         "C"
@@ -258,7 +258,7 @@
           "image": "etapes/F4/1.webp"
         },
         {
-          "time": 0.11,
+          "time": 0.18,
           "at": 0.48,
           "label": "Flexion",
           "text": "Ramène le rouleau sous le siège en pliant les genoux.",
@@ -266,7 +266,7 @@
           "image": "etapes/F4/2.webp"
         },
         {
-          "time": 0.55,
+          "time": 0.57,
           "at": 0.97,
           "label": "Retour",
           "text": "Laisse remonter les jambes en freinant la charge.",
@@ -303,7 +303,7 @@
       "description": "Lève le bras vers la hauteur d’épaule si confortable puis redescends. Change de bras.",
       "error": "Épaule qui monte vers l’oreille",
       "fix": "Allège, repars sans élan.",
-      "duration": 12,
+      "duration": 18,
       "sessions": [
         "A"
       ],
@@ -320,7 +320,7 @@
           "image": "etapes/F5/1.webp"
         },
         {
-          "time": 0.055,
+          "time": 0.09,
           "at": 0.245,
           "label": "Bras droit",
           "text": "Lève le bras sur le côté sans hausser l’épaule.",
@@ -328,15 +328,15 @@
           "image": "etapes/F5/2.webp"
         },
         {
-          "time": 0.275,
-          "at": 0.474,
+          "time": 0.285,
+          "at": 0.462,
           "label": "Retour",
           "text": "Redescends lentement sans donner d’élan.",
           "breath": "Inspire",
           "image": "etapes/F5/3.webp"
         },
         {
-          "time": 0.48,
+          "time": 0.47,
           "at": 0.5,
           "label": "Autre côté",
           "text": "Reprends tes appuis avant de changer de côté.",
@@ -344,7 +344,7 @@
           "image": "etapes/F5/4.webp"
         },
         {
-          "time": 0.555,
+          "time": 0.59,
           "at": 0.747,
           "label": "Bras gauche",
           "text": "Lève le bras sur le côté sans hausser l’épaule.",
@@ -352,7 +352,7 @@
           "image": "etapes/F5/5.webp"
         },
         {
-          "time": 0.775,
+          "time": 0.785,
           "at": 0.982,
           "label": "Retour",
           "text": "Redescends lentement sans donner d’élan.",
@@ -377,10 +377,10 @@
       "group": "Gainage du tronc",
       "camera": [
         0.115,
-        0.27,
-        1.89,
-        6,
-        14
+        0.295,
+        1.912,
+        5,
+        12
       ],
       "action": "Décolle les genoux en prenant appui sur tes avant-bras.",
       "back": "Repose les genoux avec contrôle.",
@@ -389,7 +389,7 @@
       "description": "Maintiens le bassin en respirant. Repose les genoux pour finir.",
       "error": "Dos qui se creuse",
       "fix": "Termine la tenue et choisis un support plus haut.",
-      "duration": 9,
+      "duration": 10,
       "sessions": [
         "A"
       ],
@@ -446,11 +446,11 @@
       "title": "Squat à levier",
       "group": "Quadriceps et fessiers",
       "camera": [
-        -0.294,
-        0.963,
-        2.36,
-        20,
-        10
+        -0.273,
+        0.973,
+        2.19,
+        13,
+        7
       ],
       "action": "Descends en gardant tes appuis stables.",
       "back": "Pousse dans les pieds pour remonter sans rebond.",
@@ -459,7 +459,7 @@
       "description": "Descends en gardant les appuis puis remonte sans rebond.",
       "error": "Appui perdu",
       "fix": "Réduis l’amplitude et fais revoir la position.",
-      "duration": 6.5,
+      "duration": 10,
       "sessions": [
         "B"
       ],
@@ -476,7 +476,7 @@
           "image": "etapes/F7/1.webp"
         },
         {
-          "time": 0.11,
+          "time": 0.18,
           "at": 0.48,
           "label": "Descente",
           "text": "Descends en gardant tes appuis stables.",
@@ -484,7 +484,7 @@
           "image": "etapes/F7/2.webp"
         },
         {
-          "time": 0.55,
+          "time": 0.57,
           "at": 0.97,
           "label": "Remontée",
           "text": "Pousse dans les pieds pour remonter sans rebond.",
@@ -521,7 +521,7 @@
       "description": "Fléchis dans la zone maîtrisée puis repousse la plateforme.",
       "error": "Bassin qui bascule",
       "fix": "Limite la descente. Ne transpose pas un réglage de F7.",
-      "duration": 6.5,
+      "duration": 10,
       "sessions": [],
       "source": "Guide corrigé · page 16",
       "file": "videos/F8.mp4",
@@ -536,7 +536,7 @@
           "image": "etapes/F8/1.webp"
         },
         {
-          "time": 0.11,
+          "time": 0.18,
           "at": 0.48,
           "label": "Descente",
           "text": "Descends le long des rails en gardant le dos soutenu.",
@@ -544,7 +544,7 @@
           "image": "etapes/F8/2.webp"
         },
         {
-          "time": 0.55,
+          "time": 0.57,
           "at": 0.97,
           "label": "Remontée",
           "text": "Repousse la plateforme sans perdre tes appuis.",
@@ -581,7 +581,7 @@
       "description": "Ramène les coudes en arrière, puis tends progressivement les bras.",
       "error": "Thorax qui décolle",
       "fix": "Allège et garde le contact.",
-      "duration": 6.5,
+      "duration": 10,
       "sessions": [
         "B"
       ],
@@ -598,7 +598,7 @@
           "image": "etapes/F9/1.webp"
         },
         {
-          "time": 0.11,
+          "time": 0.18,
           "at": 0.48,
           "label": "Tirage",
           "text": "Tire les coudes vers l’arrière, poitrine contre le support.",
@@ -606,7 +606,7 @@
           "image": "etapes/F9/2.webp"
         },
         {
-          "time": 0.55,
+          "time": 0.57,
           "at": 0.97,
           "label": "Retour",
           "text": "Raccompagne les poignées sans quitter l’appui.",
@@ -630,11 +630,11 @@
       "title": "Développé incliné aux poulies",
       "group": "Pectoraux",
       "camera": [
-        -0.18,
-        0.834,
-        2.19,
-        42,
-        19
+        -0.22,
+        0.812,
+        2.24,
+        29,
+        11
       ],
       "action": "Pousse les deux poignées vers le haut et l’avant.",
       "back": "Reviens des deux côtés ensemble.",
@@ -643,7 +643,7 @@
       "description": "Pousse vers l’avant et le haut puis reviens des deux côtés ensemble.",
       "error": "Trajets différents",
       "fix": "Arrête et revois l’installation, sinon choisis F2.",
-      "duration": 6.5,
+      "duration": 10,
       "sessions": [],
       "source": "Guide corrigé · page 18",
       "file": "videos/F10.mp4",
@@ -658,7 +658,7 @@
           "image": "etapes/F10/1.webp"
         },
         {
-          "time": 0.11,
+          "time": 0.18,
           "at": 0.48,
           "label": "Poussée",
           "text": "Pousse les deux poignées vers le haut et l’avant.",
@@ -666,7 +666,7 @@
           "image": "etapes/F10/2.webp"
         },
         {
-          "time": 0.55,
+          "time": 0.57,
           "at": 0.97,
           "label": "Retour",
           "text": "Reviens des deux côtés ensemble.",
@@ -703,7 +703,7 @@
       "description": "Monte jusqu’à aligner tronc et cuisses puis redescends lentement.",
       "error": "Dos qui se cambre en haut",
       "fix": "Arrête la montée plus tôt.",
-      "duration": 6.5,
+      "duration": 10,
       "sessions": [],
       "source": "Guide corrigé · page 19",
       "file": "videos/F11.mp4",
@@ -718,7 +718,7 @@
           "image": "etapes/F11/1.webp"
         },
         {
-          "time": 0.11,
+          "time": 0.18,
           "at": 0.48,
           "label": "Montée",
           "text": "Soulève le bassin jusqu’à aligner le tronc et les cuisses.",
@@ -726,7 +726,7 @@
           "image": "etapes/F11/2.webp"
         },
         {
-          "time": 0.55,
+          "time": 0.57,
           "at": 0.97,
           "label": "Retour",
           "text": "Redescends lentement en gardant les pieds posés.",
@@ -763,7 +763,7 @@
       "description": "Plie les coudes puis accompagne la descente.",
       "error": "Buste qui part en arrière",
       "fix": "Allège et garde les coudes fixes.",
-      "duration": 6.5,
+      "duration": 10,
       "sessions": [
         "B"
       ],
@@ -780,7 +780,7 @@
           "image": "etapes/F12/1.webp"
         },
         {
-          "time": 0.11,
+          "time": 0.18,
           "at": 0.48,
           "label": "Flexion",
           "text": "Plie les coudes, poignets dans l’axe des avant-bras.",
@@ -788,7 +788,7 @@
           "image": "etapes/F12/2.webp"
         },
         {
-          "time": 0.55,
+          "time": 0.57,
           "at": 0.97,
           "label": "Retour",
           "text": "Abaisse la barre sans basculer le buste.",
@@ -813,10 +813,10 @@
       "group": "Triceps",
       "camera": [
         0.34,
-        1.026,
-        2.486,
-        25,
-        11
+        1.085,
+        2.494,
+        18,
+        8
       ],
       "action": "Tends les coudes sans les claquer.",
       "back": "Laisse remonter la corde sans avancer les bras.",
@@ -825,7 +825,7 @@
       "description": "Déplie les coudes sans les claquer puis laisse remonter la corde.",
       "error": "Tu pousses avec le buste",
       "fix": "Réduis la charge.",
-      "duration": 6.5,
+      "duration": 10,
       "sessions": [
         "B"
       ],
@@ -842,7 +842,7 @@
           "image": "etapes/F13/1.webp"
         },
         {
-          "time": 0.11,
+          "time": 0.18,
           "at": 0.48,
           "label": "Extension",
           "text": "Tends les coudes sans les claquer.",
@@ -850,7 +850,7 @@
           "image": "etapes/F13/2.webp"
         },
         {
-          "time": 0.55,
+          "time": 0.57,
           "at": 0.97,
           "label": "Retour",
           "text": "Laisse remonter la corde sans avancer les bras.",
@@ -887,7 +887,7 @@
       "description": "Tire vers le ventre puis accompagne le retour sans t’enrouler.",
       "error": "Tu te penches en arrière",
       "fix": "Allège et garde le tronc stable.",
-      "duration": 6.5,
+      "duration": 10,
       "sessions": [
         "C"
       ],
@@ -904,7 +904,7 @@
           "image": "etapes/F14/1.webp"
         },
         {
-          "time": 0.11,
+          "time": 0.18,
           "at": 0.48,
           "label": "Tirage",
           "text": "Tire la poignée vers le ventre, buste stable.",
@@ -912,7 +912,7 @@
           "image": "etapes/F14/2.webp"
         },
         {
-          "time": 0.55,
+          "time": 0.57,
           "at": 0.97,
           "label": "Retour",
           "text": "Laisse les bras se tendre en contrôlant le retour.",
@@ -949,7 +949,7 @@
       "description": "Pousse vers le haut puis reviens à une hauteur confortable.",
       "error": "Tu cambres",
       "fix": "Termine la série et revois le réglage avant un nouvel essai.",
-      "duration": 6.5,
+      "duration": 10,
       "sessions": [
         "C"
       ],
@@ -966,7 +966,7 @@
           "image": "etapes/F15/1.webp"
         },
         {
-          "time": 0.11,
+          "time": 0.18,
           "at": 0.48,
           "label": "Poussée",
           "text": "Pousse vers le haut sans cambrer le dos.",
@@ -974,7 +974,7 @@
           "image": "etapes/F15/2.webp"
         },
         {
-          "time": 0.55,
+          "time": 0.57,
           "at": 0.97,
           "label": "Retour",
           "text": "Redescends à une hauteur confortable.",
@@ -1011,7 +1011,7 @@
       "description": "Rapproche les bras devant toi puis ouvre en gardant le même angle de coude.",
       "error": "Bras loin derrière le buste",
       "fix": "Limite l’ouverture.",
-      "duration": 6.5,
+      "duration": 10,
       "sessions": [],
       "source": "Guide corrigé · page 24",
       "file": "videos/F16.mp4",
@@ -1026,7 +1026,7 @@
           "image": "etapes/F16/1.webp"
         },
         {
-          "time": 0.11,
+          "time": 0.18,
           "at": 0.48,
           "label": "Fermeture",
           "text": "Rapproche les mains devant toi en gardant les coudes souples.",
@@ -1034,7 +1034,7 @@
           "image": "etapes/F16/2.webp"
         },
         {
-          "time": 0.55,
+          "time": 0.57,
           "at": 0.97,
           "label": "Retour",
           "text": "Ouvre les bras sans chercher à passer derrière le buste.",
@@ -1060,7 +1060,7 @@
       "camera": [
         0.151,
         0.66,
-        2.11,
+        2.18,
         7,
         10
       ],
@@ -1071,7 +1071,7 @@
       "description": "Pousse avec les jambes, ouvre le buste, puis tire avec les bras. Retour dans l’ordre inverse.",
       "error": "Poignée qui monte au cou",
       "fix": "Vise les côtes basses. Revois les six temps au ralenti.",
-      "duration": 10,
+      "duration": 18,
       "sessions": [],
       "source": "Guide corrigé · page 25",
       "file": "videos/F17.mp4",
@@ -1163,7 +1163,7 @@
       "description": "Tends les genoux puis contrôle la descente.",
       "error": "Tu donnes un coup de pied",
       "fix": "Allège et ralentis. Ne remplace jamais F4.",
-      "duration": 6.5,
+      "duration": 10,
       "sessions": [],
       "source": "Guide corrigé · page 26",
       "file": "videos/F18.mp4",
@@ -1178,7 +1178,7 @@
           "image": "etapes/F18/1.webp"
         },
         {
-          "time": 0.11,
+          "time": 0.18,
           "at": 0.48,
           "label": "Extension",
           "text": "Tends les genoux en soulevant le rouleau.",
@@ -1186,7 +1186,7 @@
           "image": "etapes/F18/2.webp"
         },
         {
-          "time": 0.55,
+          "time": 0.57,
           "at": 0.97,
           "label": "Retour",
           "text": "Redescends lentement sans laisser tomber la charge.",
@@ -1210,10 +1210,10 @@
       "title": "Crunch à la poulie haute",
       "group": "Abdominaux",
       "camera": [
-        0.188,
-        1.06,
-        2.645,
-        7,
+        0.178,
+        1.093,
+        2.426,
+        14,
         9
       ],
       "action": "Enroule doucement le tronc, côtes vers le bassin.",
@@ -1223,7 +1223,7 @@
       "description": "Enroule le tronc pour rapprocher les côtes du bassin puis reviens lentement.",
       "error": "Seuls les bras bougent",
       "fix": "Garde la corde près de la tête et fais vérifier le geste.",
-      "duration": 6.5,
+      "duration": 10,
       "sessions": [],
       "source": "Guide corrigé · page 27",
       "file": "videos/F19.mp4",
@@ -1238,7 +1238,7 @@
           "image": "etapes/F19/1.webp"
         },
         {
-          "time": 0.11,
+          "time": 0.18,
           "at": 0.48,
           "label": "Flexion",
           "text": "Enroule doucement le tronc, côtes vers le bassin.",
@@ -1246,7 +1246,7 @@
           "image": "etapes/F19/2.webp"
         },
         {
-          "time": 0.55,
+          "time": 0.57,
           "at": 0.97,
           "label": "Retour",
           "text": "Déroule le tronc en gardant la corde près de la tête.",
@@ -1283,7 +1283,7 @@
       "description": "Pousse vers l’arrière, reviens lentement, puis change de jambe.",
       "error": "Bassin qui tourne ou dos qui se creuse",
       "fix": "Raccourcis le trajet. Fais les deux côtés avant de valider la série.",
-      "duration": 12,
+      "duration": 18,
       "sessions": [
         "B"
       ],
@@ -1300,7 +1300,7 @@
           "image": "etapes/R1/1.webp"
         },
         {
-          "time": 0.055,
+          "time": 0.09,
           "at": 0.245,
           "label": "Jambe droite",
           "text": "Pousse la plateforme vers l’arrière sans tourner le bassin.",
@@ -1308,15 +1308,15 @@
           "image": "etapes/R1/2.webp"
         },
         {
-          "time": 0.275,
-          "at": 0.474,
+          "time": 0.285,
+          "at": 0.462,
           "label": "Retour",
           "text": "Ramène la jambe avec contrôle.",
           "breath": "Inspire",
           "image": "etapes/R1/3.webp"
         },
         {
-          "time": 0.48,
+          "time": 0.47,
           "at": 0.5,
           "label": "Autre côté",
           "text": "Reprends tes appuis avant de changer de côté.",
@@ -1324,7 +1324,7 @@
           "image": "etapes/R1/4.webp"
         },
         {
-          "time": 0.555,
+          "time": 0.59,
           "at": 0.747,
           "label": "Jambe gauche",
           "text": "Pousse la plateforme vers l’arrière sans tourner le bassin.",
@@ -1332,7 +1332,7 @@
           "image": "etapes/R1/5.webp"
         },
         {
-          "time": 0.775,
+          "time": 0.785,
           "at": 0.982,
           "label": "Retour",
           "text": "Ramène la jambe avec contrôle.",
@@ -1369,7 +1369,7 @@
       "description": "Soulève les deux talons ensemble puis repose-les lentement.",
       "error": "Tu rebondis ou te déséquilibres",
       "fix": "Ralentis, garde l’appui et réduis la hauteur.",
-      "duration": 6.5,
+      "duration": 10,
       "sessions": [
         "A",
         "C"
@@ -1387,7 +1387,7 @@
           "image": "etapes/M1/1.webp"
         },
         {
-          "time": 0.11,
+          "time": 0.18,
           "at": 0.48,
           "label": "Montée",
           "text": "Soulève les talons ensemble, mains sur l’appui.",
@@ -1395,7 +1395,7 @@
           "image": "etapes/M1/2.webp"
         },
         {
-          "time": 0.55,
+          "time": 0.57,
           "at": 0.97,
           "label": "Retour",
           "text": "Repose les talons doucement, sans rebond.",
@@ -1432,7 +1432,7 @@
       "description": "Monte sur l’avant des pieds sans élan puis redescends doucement.",
       "error": "Équilibre incertain",
       "fix": "Repose les haltères et reviens à M1 avec appui.",
-      "duration": 6.5,
+      "duration": 10,
       "sessions": [],
       "source": "Mayo Clinic · Calf raise with dumbbell",
       "file": "videos/M2.mp4",
@@ -1447,7 +1447,7 @@
           "image": "etapes/M2/1.webp"
         },
         {
-          "time": 0.11,
+          "time": 0.18,
           "at": 0.48,
           "label": "Montée",
           "text": "Monte sur l’avant des pieds en gardant les bras relâchés.",
@@ -1455,7 +1455,7 @@
           "image": "etapes/M2/2.webp"
         },
         {
-          "time": 0.55,
+          "time": 0.57,
           "at": 0.97,
           "label": "Retour",
           "text": "Repose doucement les talons et garde ton équilibre.",
@@ -1480,10 +1480,10 @@
       "group": "Tronc et stabilité du bassin",
       "camera": [
         0.025,
-        0.445,
-        2.123,
-        -25,
-        19
+        0.436,
+        2.19,
+        24,
+        16
       ],
       "action": "Allonge le bras et la jambe opposée sans creuser le dos.",
       "back": "Ramène la main et le genou au sol.",
@@ -1492,7 +1492,7 @@
       "description": "Allonge bras droit et jambe gauche. Respire, reviens au centre et inverse la diagonale.",
       "error": "Bassin qui tourne",
       "fix": "Vise moins haut ou commence par un seul membre à la fois.",
-      "duration": 12,
+      "duration": 18,
       "sessions": [
         "B"
       ],
@@ -1509,7 +1509,7 @@
           "image": "etapes/G1/1.webp"
         },
         {
-          "time": 0.055,
+          "time": 0.09,
           "at": 0.245,
           "label": "Bras droit et jambe gauche",
           "text": "Allonge le bras et la jambe opposée sans creuser le dos.",
@@ -1517,15 +1517,15 @@
           "image": "etapes/G1/2.webp"
         },
         {
-          "time": 0.275,
-          "at": 0.474,
+          "time": 0.285,
+          "at": 0.462,
           "label": "Retour",
           "text": "Ramène la main et le genou au sol.",
           "breath": "Respire librement",
           "image": "etapes/G1/3.webp"
         },
         {
-          "time": 0.48,
+          "time": 0.47,
           "at": 0.5,
           "label": "Autre côté",
           "text": "Reprends tes appuis avant de changer de côté.",
@@ -1533,7 +1533,7 @@
           "image": "etapes/G1/4.webp"
         },
         {
-          "time": 0.555,
+          "time": 0.59,
           "at": 0.747,
           "label": "Bras gauche et jambe droite",
           "text": "Allonge le bras et la jambe opposée sans creuser le dos.",
@@ -1541,7 +1541,7 @@
           "image": "etapes/G1/5.webp"
         },
         {
-          "time": 0.775,
+          "time": 0.785,
           "at": 0.982,
           "label": "Retour",
           "text": "Ramène la main et le genou au sol.",
@@ -1561,5 +1561,5 @@
       }
     }
   ],
-  "visualRevision": 3
+  "visualRevision": 5
 }

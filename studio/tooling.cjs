@@ -8,7 +8,9 @@ async function bench(){
  page.on('pageerror',console.error)
  await page.setContent('<body style="margin:0"><canvas id="screen" width="1000" height="800"></canvas><canvas id="grid"></canvas>')
  await page.evaluate(list=>{window.data=list},require('./catalog.cjs').list)
- await page.addScriptTag({content:bundle("import {render,checkFigure} from './studio/model.js';window.checkFigure=checkFigure;window.draw=(id,t,yaw=0)=>render(document.getElementById('screen'),window.data.find(d=>d.id===id),t,yaw);window.ids=window.data.map(d=>d.id)")})
+ await page.addScriptTag({content:bundle("import {prepareStudio} from './studio/finish.js';import {render,checkFigure} from './studio/model.js';window.loadStudio=prepareStudio;window.checkFigure=checkFigure;window.draw=(id,t,yaw=0)=>render(document.getElementById('screen'),window.data.find(d=>d.id===id),t,yaw);window.ids=window.data.map(d=>d.id)")})
+ const plates=Object.fromEntries(['F1','F5','F12'].map(id=>[id,require('./photos.cjs').encode('Demonstrations/photos/'+id+'.png')]))
+ await page.evaluate(plates=>loadStudio(id=>plates[id]),plates)
  return [b,page]
 }
 module.exports={dep,bundle,bench}

@@ -1,6 +1,7 @@
 import * as T from 'three'
 import {RoundedBoxGeometry} from 'three/examples/jsm/geometries/RoundedBoxGeometry.js'
 import {pose} from './poses.js'
+import {studioLight} from './studio-light.js'
 export const P=(x=0,y=0,z=0)=>new T.Vector3(x,y,z), off=(p,...args)=>p.clone().add(P(...args)),
   move=(p,v,d)=>p.clone().addScaledVector(v,d), mix=(a,b,t)=>a.clone().lerp(b,t),
   rad=a=>a*Math.PI/180, vec=(a,r=1)=>P(Math.cos(rad(a))*r,Math.sin(rad(a))*r,0)
@@ -11,17 +12,28 @@ export function joint(a,b,l,r,pole){
  const o=pole.clone().addScaledVector(v,-pole.dot(v)).normalize()
  return move(move(a,v,j),o,Math.sqrt(Math.max(0,l*l-j*j)))
 }
-export const ink=0x202c3b, frame=0x607380,steel=0xa3b3bd, pad=0x253d4a, accent=0x00a89e, rubber=0x101d29, cream=0xf5f8f6
+export const ink=0x202126, frame=0x37383c,steel=0xb3b6b9, pad=0x292a30, accent=0x67696d, rubber=0x16171b, cream=0xf5f8f6
 import {athlete} from './athlete.js'
 export {obj,geometry}
 const shapes=new Map(),paint=new Map()
 function geometry(key,make){if(!shapes.has(key))shapes.set(key,make());return shapes.get(key)}
 const sphere=new T.SphereGeometry(1,28,18),cube=new RoundedBoxGeometry(1,1,1,2,.085),cyl=new T.CylinderGeometry(1,1,1,28)
 function material(col){
- if(!paint.has(col))paint.set(col,new T.MeshStandardMaterial({color:col,roughness:col===steel?.29:.69,metalness:col===steel?.54:.04}))
+ if(!paint.has(col))paint.set(col,new T.MeshStandardMaterial({color:col,roughness:col===steel?.24:col===frame?.34:col===ink?.38:col===pad?.49:.73,metalness:col===steel?.88:col===frame?.66:col===ink?.55:.025}))
  return paint.get(col)
 }
 let pool=[],cursor=0
+// Fit a multi-mesh part to a joint in the current pose. Only transform the
+// meshes emitted by this call, never the cached, shared source geometries.
+export function attach(pivot,target,rotation,build){
+ const start=cursor
+ build()
+ for(let i=start;i<cursor;i++){
+  const m=pool[i]
+  m.position.sub(pivot).applyQuaternion(rotation).add(target)
+  m.quaternion.premultiply(rotation)
+ }
+}
 function obj(g,c,p,x=1,h=1,w=1,axis=null,turn=0){
  let m=pool[cursor++]
  if(!m){m=new T.Mesh(g,material(c));pool.push(m);model.add(m);m.castShadow=true;m.receiveShadow=true}
@@ -38,25 +50,36 @@ export function cross(p,w,r,c){return rod(off(p,0,0,-w/2),off(p,0,0,w/2),r,c)}
 const scene=new T.Scene(),model=new T.Group()
 scene.add(model)
 const cam=new T.OrthographicCamera(-1,1,1,-1,.01,45)
-let renderer
+let renderer,studio
 function setup(canvas){
  renderer=new T.WebGLRenderer({canvas,antialias:true,alpha:false,preserveDrawingBuffer:true})
- renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap
- scene.background=new T.Color(0xe4ebe9)
- scene.add(new T.HemisphereLight(0xfffcf7,0xb5c7d8,1.63))
- const fill=new T.DirectionalLight(0xffede5,.63)
- fill.position.set(4,1,-1.5);scene.add(fill)
- let key=new T.DirectionalLight(0xfff4e3,1.96)
- key.position.set(3.2,5,2.6);key.castShadow=true
- Object.assign(key.shadow.camera,{left:-2.3,right:2.3,top:2.65,bottom:-2.45,near:.1,far:16})
- key.shadow.mapSize.set(2048,2048);key.shadow.bias=-.00022;key.shadow.normalBias=.007
- key.shadow.radius=4;scene.add(key)
- const rim=new T.DirectionalLight(0xe3f6ff,2.6);rim.position.set(-2,3,-4);scene.add(rim)
- const floor=new T.Mesh(new T.PlaneGeometry(200,200),new T.MeshStandardMaterial({color:0xc2cecf,roughness:1}))
+ renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.VSMShadowMap
+ // Large white cards for broad reflections along the graphite powder coating.
+ const room=new T.Scene()
+ room.background=new T.Color(0x48515d)
+ const card=(x,y,z,w,h,power)=>{
+  const panel=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:new T.Color(power,power,power)}))
+  panel.position.set(x,y,z);panel.lookAt(0,0,0);room.add(panel)
+ }
+ card(3,3,2,2.4,5,3.8);card(-3,1,-1,.85,5,3);card(0,5,0,5,4,2)
+ card(-1,1,4,3.7,2.6,.68);card(-.4,.4,-4,4,.85,1.3)
+ const gen=new T.PMREMGenerator(renderer)
+ scene.environment=gen.fromScene(room,.05).texture;gen.dispose()
+ scene.environmentIntensity=.58
+ scene.background=new T.Color(0xe4ecef)
+ scene.add(new T.HemisphereLight(0xfffaf7,0xb5b6bc,.97))
+ const fill=new T.DirectionalLight(0xffeedf,.4)
+ fill.position.set(1,1,3);scene.add(fill)
+ const key=new T.DirectionalLight(0xfff8ef,1.56)
+ key.position.set(2.6,6,3);key.castShadow=true
+ Object.assign(key.shadow.camera,{left:-2.3,right:2.3,top:2.6,bottom:-2.3,near:.1,far:16})
+ key.shadow.mapSize.set(1024,1024);key.shadow.bias=-.00015;key.shadow.normalBias=.005
+ key.shadow.radius=9;key.shadow.blurSamples=16;scene.add(key)
+ const rim=new T.DirectionalLight(0xe1efff,1.2);rim.position.set(-2,3,-4);scene.add(rim)
+ const floor=new T.Mesh(new T.PlaneGeometry(200,200),new T.ShadowMaterial({opacity:.16,color:0x151925,depthWrite:true}))
  floor.rotation.x=-Math.PI/2;floor.position.y=-.001;floor.receiveShadow=true;scene.add(floor)
- const grid=new T.GridHelper(16,32,0x6a8b94,0x6a8b94)
- grid.material.opacity=.13;grid.material.transparent=true;scene.add(grid)
- scene.fog=new T.Fog(0xe4ebe9,7.6,12)
+ scene.fog=new T.Fog(0xe4ecef,8.95,12)
+ if(renderer.extensions.has('EXT_color_buffer_float'))studio=studioLight(renderer)
 }
 export function render(canvas,info,t,rotation=0,zoom=1,tilt=0){
  if(!renderer)setup(canvas)
@@ -79,7 +102,8 @@ export function render(canvas,info,t,rotation=0,zoom=1,tilt=0){
  Object.assign(cam,{left:-size*w/h,right:size*w/h,bottom:-size,top:size})
  cam.position.copy(center).add(P(Math.sin(a)*Math.cos(b),Math.sin(b),Math.cos(a)*Math.cos(b)).multiplyScalar(7.5))
  cam.lookAt(center);cam.updateProjectionMatrix()
- renderer.render(scene,cam)
+ if(studio)studio(scene,cam,w,h)
+ else renderer.render(scene,cam)
  const point=p.focus.clone().project(cam)
  return {x:(1+point.x)*w/2,y:(1-point.y)*h/2,pose:p}
 }

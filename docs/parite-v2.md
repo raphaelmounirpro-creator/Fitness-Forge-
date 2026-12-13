@@ -2,7 +2,11 @@
 
 La référence est Mon Coach Sport 0.10.0, révision locale `64288a84325bc820eed2c5167ef4f5e5e0ffdfda`. Les sources de Sport restent intactes. Les intitulés et consignes de F1 à F19 proviennent du guide corrigé. Les planches et les clips du [catalogue](../Demonstrations/catalogue.json) sont illustratifs et en attente de relecture professionnelle.
 
-## Périmètre du pilote 2.0.0-alpha02
+## Périmètre du pilote 2.0.0-alpha05
+
+Le [modèle de la presse à cuisses F1](../dist/captures/F1-alpha04.png) sert de référence aux [23 vidéos](../dist/captures/Videos-alpha05.jpg). Cette version remplace les 22 autres clips et les 80 vues associées dans la visionneuse. Les séries, les consignes, les durées, les planches et les références du guide restent identiques.
+
+Chaque fiche permet de passer des [deux positions en photo](../dist/captures/Photos-alpha03.png) à la [démonstration 3D](../dist/captures/Video-alpha05.png). Les 23 clips reprennent les couleurs et les matières des planches. La phase, la consigne et les indications de respiration apparaissent sous le mouvement. Les fichiers vidéo sont inclus dans le pilote pour permettre la lecture hors ligne, en vitesse normale ou à demi-vitesse.
 
 L’[écran de séance](../dist/captures/Seance-alpha02.png) réunit la progression, la photo, la consigne et les champs de saisie. Les valeurs d’exemple ne sont pas enregistrées. « Modifier l’exercice » ouvre les variantes disponibles pour le mouvement tant qu’aucune de ses séries n’est validée. Le chronomètre apparaît pendant le repos et peut être relancé manuellement.
 
@@ -20,7 +24,7 @@ L’[écran de séance](../dist/captures/Seance-alpha02.png) réunit la progress
 
 ## Stockage et limites
 
-L’identifiant du pilote est `be.moncoachsport.forge.dev`. Le code de version est 17. La variante de production est désactivée. Le pilote ne lit ni ne remplace la base `sport.db`. Le fichier `forge-pilot.db` emploie son propre schéma version 1. Les exercices et séries sont liés par clés étrangères et chaque mutation de séance est transactionnelle. Une série sans horodatage de validation reste un brouillon. Une correction de série validée demande une confirmation. La fermeture d’une correction avant confirmation conserve l’ancienne valeur.
+L’identifiant du pilote est `be.moncoachsport.forge.dev`. Le code de version est 20. La variante de production est désactivée. Le pilote ne lit ni ne remplace la base `sport.db`. Le fichier `forge-pilot.db` emploie son propre schéma version 1. Les exercices et séries sont liés par clés étrangères et chaque mutation de séance est transactionnelle. Une série sans horodatage de validation reste un brouillon. Une correction de série validée demande une confirmation. La fermeture d’une correction avant confirmation conserve l’ancienne valeur.
 
 Les données de ce pilote sont locales, sans transfert automatique vers la future version de production. Une désinstallation les efface. Conserver Mon Coach Sport pour l’historique réel. La migration nécessitera une copie de base v4 de test, une comparaison des contenus avant et après, les tests des formats historiques et la vérification d’une mise à jour signée.
 

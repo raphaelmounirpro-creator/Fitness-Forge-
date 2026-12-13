@@ -1,4 +1,5 @@
 import {render,track} from './model.js'
+import {prepareStudio} from './finish.js'
 import {exercises as list,days,fps} from './embedded.json'
 const $=id=>document.getElementById(id)
 const paths={info:'M12 11v6M12 7v.1M22 12a10 10 0 1 1-20 0a10 10 0 1 1 20 0',x:'M5 5l14 14M19 5L5 19',search:'M20 20l-5-5M17 10a7 7 0 1 1-14 0a7 7 0 1 1 14 0',left:'M15 5l-7 7 7 7',right:'M9 5l7 7-7 7',play:'M6 4l13 8-13 8Z',pause:'M7 5h2v14H7zM15 5h2v14h-2z',back:'M18 5L8 12l10 7zM5 5v14',forward:'M6 5l10 7-10 7zM19 5v14',loop:'M18 2l4 4-4 4M2 11v-1a4 4 0 014-4h16M6 22l-4-4 4-4m16-1v1a4 4 0 01-4 4H2',list:'M9 6h12M9 12h12M9 18h12M3 6h1M3 12h1M3 18h1',expand:'M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6',plus:'M5 12h14M12 5v14',minus:'M5 12h14',reset:'M4 5v6h6M4 11a8 8 0 1 1 2 7',route:'M3 18C7 3 12 23 19 6M13 6h6v6',check:'M4 12l5 5L20 6'}
@@ -7,6 +8,15 @@ document.querySelectorAll('[data-icon]').forEach(n=>{n.insertAdjacentHTML('after
 let d,filtered=list,filter='Tous',time=0,yaw=0,elevation=0,zoom=1,playing=false,loop=false,tracing=false,prevTick,lastPhase,previousPath,raf,fallback=false
 const fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
 let photo=true,panel=0
+let ready=false
+function useStills(error){
+ console.warn('Mode pas à pas',error)
+ fallback=true
+ for(const id of ['screen','lines','tools','plus','minus'])$(id).style.display='none'
+ $('still').hidden=false
+}
+prepareStudio(id=>list.find(x=>x.id===id).photo.src).catch(useStills)
+ .finally(()=>{ready=true;if(!photo)display()})
 const panels=['both','first','second']
 function frame(node,x,position){
  const {width,height,layout}=x.photo,stack=layout==='stack'
@@ -103,6 +113,7 @@ function choose(x){
 }
 function display(){
  if(photo)return showPhotos()
+ if(!ready)return
  const it=d.steps.findLastIndex(s=>s.time<=time+.000001),s=d.steps[it]
  if(!fallback){
   try{
@@ -129,11 +140,7 @@ function display(){
     const [x,y]=points.at(-1),[x0,y0]=points.at(-5)
     $('arrow').setAttribute('transform','translate('+x+' '+y+') rotate('+(Math.atan2(y-y0,x-x0)*180/Math.PI)+')')
    }
-  }catch(e){
-   console.warn('Mode pas à pas',e);fallback=true
-   for(let id of ['screen','lines','tools','plus','minus'])$(id).style.display='none'
-   $('still').hidden=false
-  }
+  }catch(e){useStills(e)}
  }
  if(fallback){$('still').src=d.images[it];$('still').alt=d.title+' · '+s.label+' · '+s.text}
  const hint=fallback?'Mode images · 3D indisponible sur cet appareil.':('Repère cerclé · '+d.focus+'. Fais glisser la scène pour changer d’angle.')

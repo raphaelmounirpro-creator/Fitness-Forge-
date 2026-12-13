@@ -18,15 +18,15 @@ function phases(d){
  if(id==='F6')return [start,[.1,.24,'Mise en place',action,breathe],[.29,.5,'Maintien','Garde le bassin stable. Arrête avant de creuser le dos.',breathe],[.72,.96,'Sortie',back,breathe]]
  if(dual){
   let [right,left]=id==='F5'?['Bras droit','Bras gauche']:id==='R1'?['Jambe droite','Jambe gauche']:['Bras droit et jambe gauche','Bras gauche et jambe droite']
-  return [start,[.055,.245,right,action,out],[.275,.474,finish,back,ret],[.48,.5,'Autre côté','Reprends tes appuis avant de changer de côté.'],[.555,.747,left,action,out],[.775,.982,finish,back,ret]]
+  return [start,[.09,.245,right,action,out],[.285,.462,finish,back,ret],[.47,.5,'Autre côté','Reprends tes appuis avant de changer de côté.'],[.59,.747,left,action,out],[.785,.982,finish,back,ret]]
  }
- return [start,[.11,.48,presets[id],action,out],[.55,.97,finish,back,ret]]
+ return [start,[.18,.48,presets[id],action,out],[.57,.97,finish,back,ret]]
 }
 for(const d of data.list){
  const id=d.id
  const [,setup,description,correction]=rows.find(r=>r[0].startsWith(id+' ·'))
  const [error,fix]=correction.split(' → ')
- const duration=['F5','R1','G1'].includes(id)?12:id==='F17'?10:id==='F6'?9:6.5
+ const duration=['F5','R1','G1','F17'].includes(id)?18:10
  Object.assign(d,{setup,description,error,fix:fix[0].toUpperCase()+fix.slice(1),duration,
   sessions:Object.keys(days).filter(k=>days[k].includes(id)),
   source:id[0]==='F'?'Guide corrigé · page '+(Number(id.slice(1))+8):({R1:'Adaptation personnelle · Rear Kick',M1:'NHS · Calf raises',M2:'Mayo Clinic · Calf raise with dumbbell',G1:'ACE · Bird-dog'})[id],

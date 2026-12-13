@@ -1,5 +1,6 @@
 package be.fitnessforge.app
 
+import android.media.MediaMetadataRetriever as Media
 import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -108,6 +109,9 @@ class GymTest {
         try{
             val assets=ui.activity.assets
             val catalog=repo.catalog()
+            val metadata=assets.open("catalogue.json").bufferedReader().use { org.json.JSONObject(it.readText()) }
+            assertEquals(5,metadata.getInt("visualRevision"))
+            assertEquals(30,metadata.getInt("fps"))
             assertEquals(23,catalog.size)
             assertEquals(83,catalog.values.sumOf{it.steps.size})
             for(item in catalog.values){
@@ -115,10 +119,28 @@ class GymTest {
                 assets.open("photos/"+item.code+".webp").use{android.graphics.BitmapFactory.decodeStream(it,null,options)}
                 assertTrue(options.outWidth>900)
                 val uri=android.net.Uri.parse("android.resource://"+ui.activity.packageName+"/raw/forge_"+item.code.lowercase())
-                val media=android.media.MediaMetadataRetriever()
+                val media=Media()
                 try {
                     media.setDataSource(ui.activity,uri)
-                    assertTrue(media.extractMetadata(android.media.MediaMetadataRetriever.METADATA_KEY_DURATION)!!.toLong()>1000)
+                    val duration=if(item.code in setOf("F5","F17","R1","G1"))18000L else 10000L
+                    assertEquals(item.code,duration,media.extractMetadata(Media.METADATA_KEY_DURATION)!!.toLong())
+                    assertEquals(item.code,"1080",media.extractMetadata(Media.METADATA_KEY_VIDEO_WIDTH))
+                    assertEquals(item.code,"1080",media.extractMetadata(Media.METADATA_KEY_VIDEO_HEIGHT))
+                    val start=requireNotNull(media.getFrameAtTime(0L,Media.OPTION_CLOSEST)){item.code}
+                    try {
+                        val at=if(item.code in setOf("F5","R1","G1"))245L else 460L
+                        val frame=requireNotNull(media.getFrameAtTime(duration*at,Media.OPTION_CLOSEST)){item.code}
+                        try {
+                            // Exclude the title, progress strip and text from the motion check.
+                            var differences=0
+                            for(y in 110..880 step 8)for(x in 8..1070 step 8){
+                                val r1=android.graphics.Color.red(start.getPixel(x,y))
+                                val r2=android.graphics.Color.red(frame.getPixel(x,y))
+                                if(kotlin.math.abs(r2-r1)>25)differences++
+                            }
+                            assertTrue("Mouvement absent "+item.code,differences>20)
+                        }finally{frame.recycle()}
+                    }finally{start.recycle()}
                 } finally {media.release()}
             }
         }finally{repo.close()}
