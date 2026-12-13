@@ -1,0 +1,37 @@
+<resources>
+    <string name="home_plan">Full body · 3 jours</string>
+    <string name="home_prep">Avant ta séance</string>
+    <string name="home_go">Démarrer la séance %1$s</string>
+    <string name="home_resume">Reprendre la séance %1$s</string>
+    <string name="home_program">Programme</string>
+    <string name="home_warm">Préparation</string>
+    <string name="home_selected">Séance %1$s</string>
+    <string name="home_recommended">Prochaine séance</string>
+    <string name="home_paused">En pause</string>
+    <string name="home_active">En cours</string>
+    <string name="home_recipe">%1$d exercices  ·  %2$d séries</string>
+    <string name="home_bday">5 exercices + 2 en option  ·  10 à 12 séries</string>
+    <string name="home_day_a">Presse, dos et gainage</string>
+    <string name="home_middle">Squat, rowing et hanches</string>
+    <string name="home_last">Presse, tirages et épaules</string>
+    <string name="home_overview">Les exercices</string>
+    <string name="home_begin">%1$d / %2$d séries enregistrées</string>
+    <string name="home_tips">Choisis une ligne pour voir la démonstration.</string>
+    <string name="home_cycle">Semaine %1$d sur 8</string>
+    <string name="home_title">Ton programme</string>
+    <string name="home_prepare">Commence par 5 à 7 minutes de vélo ou d’elliptique faciles. Prépare les jambes avec 1 à 2 séries très légères de 8 à 12 répétitions. Ajoute une série légère avant la première poussée et le premier tirage.</string>
+    <string name="home_recover">Garde au moins un jour sans musculation entre deux séances. En cas de douleur, arrête le mouvement. Fais vérifier les réglages sur le poste réel.</string>
+    <string name="home_rir">Répétitions en réserve</string>
+    <string name="home_rirText">En fin de série, combien de répétitions propres pourrais-tu encore faire ? Vise %1$s répétitions en réserve pendant cette phase.</string>
+    <string name="home_after">Cardio après la séance</string>
+    <string name="home_one">8 à 12 minutes faciles</string>
+    <string name="home_two">12 à 18 minutes faciles à modérées</string>
+    <string name="home_three">15 à 20 minutes modérées</string>
+    <string name="home_four">20 à 25 minutes modérées</string>
+    <string name="home_optional">Après une séance terminée, la rotation continue dans l’ordre A, B, C. En B, le curl et les triceps sont facultatifs.</string>
+    <string name="home_newStart">Le cycle commence à ta première séance.</string>
+    <string name="home_same">Une autre séance en cours sera mise en pause.</string>
+    <string name="home_warmShort">Échauffement</string>
+    <string name="home_remain">Au programme</string>
+    <string name="home_back">Retour</string>
+</resources>

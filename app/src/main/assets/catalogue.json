@@ -1,0 +1,1565 @@
+{
+  "version": 1,
+  "lang": "fr",
+  "fps": 24,
+  "days": {
+    "A": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "M1",
+      "F6"
+    ],
+    "B": [
+      "F7",
+      "F9",
+      "F2",
+      "R1",
+      "G1",
+      "F12",
+      "F13"
+    ],
+    "C": [
+      "F1",
+      "F14",
+      "F2",
+      "F4",
+      "F3",
+      "M1",
+      "F15"
+    ]
+  },
+  "exercises": [
+    {
+      "id": "F1",
+      "title": "Presse à cuisses",
+      "group": "Quadriceps et fessiers",
+      "camera": [
+        -0.18,
+        0.72,
+        1.88,
+        12,
+        10
+      ],
+      "action": "Repousse la plateforme en gardant les talons en appui.",
+      "back": "Replie les jambes sans décoller le bassin.",
+      "focus": "Bassin en appui",
+      "setup": "Dos et bassin soutenus, talons en appui.",
+      "description": "Fléchis puis pousse, genoux dans la direction des orteils.",
+      "error": "Bassin qui se décolle",
+      "fix": "Descends moins bas et revois le dossier.",
+      "duration": 6.5,
+      "sessions": [
+        "A",
+        "C"
+      ],
+      "source": "Guide corrigé · page 9",
+      "file": "videos/F1.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "Dos et bassin soutenus, talons en appui.",
+          "breath": "",
+          "image": "etapes/F1/1.webp"
+        },
+        {
+          "time": 0.11,
+          "at": 0.48,
+          "label": "Poussée",
+          "text": "Repousse la plateforme en gardant les talons en appui.",
+          "breath": "Souffle",
+          "image": "etapes/F1/2.webp"
+        },
+        {
+          "time": 0.55,
+          "at": 0.97,
+          "label": "Retour",
+          "text": "Replie les jambes sans décoller le bassin.",
+          "breath": "Inspire",
+          "image": "etapes/F1/3.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/F1.png",
+        "width": 1122,
+        "height": 1402,
+        "layout": "stack",
+        "step": 1,
+        "action": "Poussée",
+        "tip": "Déplie les jambes sans verrouiller les genoux. Les talons restent en appui et le bassin au dossier.",
+        "source": "ImageGen · illustration IA"
+      }
+    },
+    {
+      "id": "F2",
+      "title": "Chest press guidée",
+      "group": "Pectoraux",
+      "camera": [
+        0.1,
+        0.92,
+        2.25,
+        28,
+        13
+      ],
+      "action": "Pousse les poignées, poignets alignés.",
+      "back": "Freine le retour sans forcer les coudes en arrière.",
+      "focus": "Épaules stables",
+      "setup": "Règle les poignées près du milieu du thorax.",
+      "description": "Pousse dans l’axe des avant-bras puis freine le retour.",
+      "error": "Dos qui quitte le siège",
+      "fix": "Réduis la charge et garde le dos soutenu.",
+      "duration": 6.5,
+      "sessions": [
+        "A",
+        "B",
+        "C"
+      ],
+      "source": "Guide corrigé · page 10",
+      "file": "videos/F2.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "Règle les poignées près du milieu du thorax.",
+          "breath": "",
+          "image": "etapes/F2/1.webp"
+        },
+        {
+          "time": 0.11,
+          "at": 0.48,
+          "label": "Poussée",
+          "text": "Pousse les poignées, poignets alignés.",
+          "breath": "Souffle",
+          "image": "etapes/F2/2.webp"
+        },
+        {
+          "time": 0.55,
+          "at": 0.97,
+          "label": "Retour",
+          "text": "Freine le retour sans forcer les coudes en arrière.",
+          "breath": "Inspire",
+          "image": "etapes/F2/3.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/F2.png",
+        "width": 1536,
+        "height": 1024,
+        "layout": "pair",
+        "step": 1,
+        "action": "Poussée",
+        "tip": "Suis les poignées depuis la poitrine. Le dos reste en contact avec le dossier.",
+        "source": "ImageGen · illustration IA"
+      }
+    },
+    {
+      "id": "F3",
+      "title": "Tirage vertical",
+      "group": "Grand dorsal",
+      "camera": [
+        -0.033,
+        0.99,
+        2.38,
+        43,
+        10
+      ],
+      "action": "Amène la barre devant toi, vers le haut du thorax.",
+      "back": "Accompagne la remontée, sans te balancer.",
+      "focus": "Barre devant soi",
+      "setup": "Cuisses maintenues, prise confortable.",
+      "description": "Tire devant vers le haut du thorax puis laisse remonter les bras lentement.",
+      "error": "Tu te balances",
+      "fix": "Allège. Ne tire pas derrière la nuque.",
+      "duration": 6.5,
+      "sessions": [
+        "A",
+        "C"
+      ],
+      "source": "Guide corrigé · page 11",
+      "file": "videos/F3.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "Cuisses maintenues, prise confortable.",
+          "breath": "",
+          "image": "etapes/F3/1.webp"
+        },
+        {
+          "time": 0.11,
+          "at": 0.48,
+          "label": "Tirage",
+          "text": "Amène la barre devant toi, vers le haut du thorax.",
+          "breath": "Souffle",
+          "image": "etapes/F3/2.webp"
+        },
+        {
+          "time": 0.55,
+          "at": 0.97,
+          "label": "Retour",
+          "text": "Accompagne la remontée, sans te balancer.",
+          "breath": "Inspire",
+          "image": "etapes/F3/3.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/F3.png",
+        "width": 1536,
+        "height": 1024,
+        "layout": "pair",
+        "step": 1,
+        "action": "Tirage",
+        "tip": "Les coudes descendent de chaque côté du buste. La barre passe devant le visage.",
+        "source": "ImageGen · illustration IA"
+      }
+    },
+    {
+      "id": "F4",
+      "title": "Leg curl assis",
+      "group": "Ischio-jambiers",
+      "camera": [
+        0.35,
+        0.783,
+        1.88,
+        9,
+        9
+      ],
+      "action": "Ramène le rouleau sous le siège en pliant les genoux.",
+      "back": "Laisse remonter les jambes en freinant la charge.",
+      "focus": "Axe du genou",
+      "setup": "Genoux alignés sur les pivots, rouleau derrière les jambes.",
+      "description": "Plie les genoux puis contrôle le retour.",
+      "error": "Bassin qui monte",
+      "fix": "Vérifie le maintien des cuisses.",
+      "duration": 6.5,
+      "sessions": [
+        "A",
+        "C"
+      ],
+      "source": "Guide corrigé · page 12",
+      "file": "videos/F4.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "Genoux alignés sur les pivots, rouleau derrière les jambes.",
+          "breath": "",
+          "image": "etapes/F4/1.webp"
+        },
+        {
+          "time": 0.11,
+          "at": 0.48,
+          "label": "Flexion",
+          "text": "Ramène le rouleau sous le siège en pliant les genoux.",
+          "breath": "Souffle",
+          "image": "etapes/F4/2.webp"
+        },
+        {
+          "time": 0.55,
+          "at": 0.97,
+          "label": "Retour",
+          "text": "Laisse remonter les jambes en freinant la charge.",
+          "breath": "Inspire",
+          "image": "etapes/F4/3.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/F4.png",
+        "width": 1122,
+        "height": 1402,
+        "layout": "stack",
+        "step": 1,
+        "action": "Flexion",
+        "tip": "Les cuisses restent sur le siège. Le rouleau suit l’arrière des jambes vers le bas.",
+        "source": "ImageGen · illustration IA"
+      }
+    },
+    {
+      "id": "F5",
+      "title": "Élévation latérale à la poulie",
+      "group": "Épaules",
+      "camera": [
+        0,
+        0.92,
+        2.13,
+        77,
+        9
+      ],
+      "action": "Lève le bras sur le côté sans hausser l’épaule.",
+      "back": "Redescends lentement sans donner d’élan.",
+      "focus": "Coude souple",
+      "setup": "Poulie basse, coude souple, poignée simple.",
+      "description": "Lève le bras vers la hauteur d’épaule si confortable puis redescends. Change de bras.",
+      "error": "Épaule qui monte vers l’oreille",
+      "fix": "Allège, repars sans élan.",
+      "duration": 12,
+      "sessions": [
+        "A"
+      ],
+      "source": "Guide corrigé · page 13",
+      "file": "videos/F5.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "Poulie basse, coude souple, poignée simple.",
+          "breath": "",
+          "image": "etapes/F5/1.webp"
+        },
+        {
+          "time": 0.055,
+          "at": 0.245,
+          "label": "Bras droit",
+          "text": "Lève le bras sur le côté sans hausser l’épaule.",
+          "breath": "Souffle",
+          "image": "etapes/F5/2.webp"
+        },
+        {
+          "time": 0.275,
+          "at": 0.474,
+          "label": "Retour",
+          "text": "Redescends lentement sans donner d’élan.",
+          "breath": "Inspire",
+          "image": "etapes/F5/3.webp"
+        },
+        {
+          "time": 0.48,
+          "at": 0.5,
+          "label": "Autre côté",
+          "text": "Reprends tes appuis avant de changer de côté.",
+          "breath": "",
+          "image": "etapes/F5/4.webp"
+        },
+        {
+          "time": 0.555,
+          "at": 0.747,
+          "label": "Bras gauche",
+          "text": "Lève le bras sur le côté sans hausser l’épaule.",
+          "breath": "Souffle",
+          "image": "etapes/F5/5.webp"
+        },
+        {
+          "time": 0.775,
+          "at": 0.982,
+          "label": "Retour",
+          "text": "Redescends lentement sans donner d’élan.",
+          "breath": "Inspire",
+          "image": "etapes/F5/6.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/F5.png",
+        "width": 1536,
+        "height": 1024,
+        "layout": "pair",
+        "step": 1,
+        "action": "Élévation",
+        "tip": "Suis le coude qui monte sur le côté. Garde de l’espace entre l’épaule et l’oreille.",
+        "source": "ImageGen · illustration IA"
+      }
+    },
+    {
+      "id": "F6",
+      "title": "Planche",
+      "group": "Gainage du tronc",
+      "camera": [
+        0.115,
+        0.27,
+        1.89,
+        6,
+        14
+      ],
+      "action": "Décolle les genoux en prenant appui sur tes avant-bras.",
+      "back": "Repose les genoux avec contrôle.",
+      "focus": "Bassin stable",
+      "setup": "Coudes sous les épaules, support stable.",
+      "description": "Maintiens le bassin en respirant. Repose les genoux pour finir.",
+      "error": "Dos qui se creuse",
+      "fix": "Termine la tenue et choisis un support plus haut.",
+      "duration": 9,
+      "sessions": [
+        "A"
+      ],
+      "source": "Guide corrigé · page 14",
+      "file": "videos/F6.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "Coudes sous les épaules, support stable.",
+          "breath": "",
+          "image": "etapes/F6/1.webp"
+        },
+        {
+          "time": 0.1,
+          "at": 0.24,
+          "label": "Mise en place",
+          "text": "Décolle les genoux en prenant appui sur tes avant-bras.",
+          "breath": "Respire librement",
+          "image": "etapes/F6/2.webp"
+        },
+        {
+          "time": 0.29,
+          "at": 0.5,
+          "label": "Maintien",
+          "text": "Garde le bassin stable. Arrête avant de creuser le dos.",
+          "breath": "Respire librement",
+          "image": "etapes/F6/3.webp"
+        },
+        {
+          "time": 0.72,
+          "at": 0.96,
+          "label": "Sortie",
+          "text": "Repose les genoux avec contrôle.",
+          "breath": "Respire librement",
+          "image": "etapes/F6/4.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/F6.png",
+        "width": 1122,
+        "height": 1402,
+        "layout": "stack",
+        "step": 2,
+        "action": "Maintien",
+        "tip": "Une fois les genoux décollés, cherche une ligne continue des épaules aux talons.",
+        "source": "ImageGen · illustration IA"
+      }
+    },
+    {
+      "id": "F7",
+      "title": "Squat à levier",
+      "group": "Quadriceps et fessiers",
+      "camera": [
+        -0.294,
+        0.963,
+        2.36,
+        20,
+        10
+      ],
+      "action": "Descends en gardant tes appuis stables.",
+      "back": "Pousse dans les pieds pour remonter sans rebond.",
+      "focus": "Bassin contrôlé",
+      "setup": "Fais montrer les appuis et les sécurités du modèle réel.",
+      "description": "Descends en gardant les appuis puis remonte sans rebond.",
+      "error": "Appui perdu",
+      "fix": "Réduis l’amplitude et fais revoir la position.",
+      "duration": 6.5,
+      "sessions": [
+        "B"
+      ],
+      "source": "Guide corrigé · page 15",
+      "file": "videos/F7.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "Fais montrer les appuis et les sécurités du modèle réel.",
+          "breath": "",
+          "image": "etapes/F7/1.webp"
+        },
+        {
+          "time": 0.11,
+          "at": 0.48,
+          "label": "Descente",
+          "text": "Descends en gardant tes appuis stables.",
+          "breath": "Inspire",
+          "image": "etapes/F7/2.webp"
+        },
+        {
+          "time": 0.55,
+          "at": 0.97,
+          "label": "Remontée",
+          "text": "Pousse dans les pieds pour remonter sans rebond.",
+          "breath": "Souffle",
+          "image": "etapes/F7/3.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/F7.png",
+        "width": 1536,
+        "height": 1024,
+        "layout": "pair",
+        "step": 1,
+        "action": "Descente",
+        "tip": "Observe les hanches descendre avec les épaules. Les talons gardent le contact avec la base.",
+        "source": "ImageGen · illustration IA"
+      }
+    },
+    {
+      "id": "F8",
+      "title": "Hack squat",
+      "group": "Quadriceps et fessiers",
+      "camera": [
+        -0.154,
+        0.852,
+        2.24,
+        15,
+        12
+      ],
+      "action": "Descends le long des rails en gardant le dos soutenu.",
+      "back": "Repousse la plateforme sans perdre tes appuis.",
+      "focus": "Dos au dossier",
+      "setup": "Dos et bassin au dossier, talons posés. Apprends les butées sur place.",
+      "description": "Fléchis dans la zone maîtrisée puis repousse la plateforme.",
+      "error": "Bassin qui bascule",
+      "fix": "Limite la descente. Ne transpose pas un réglage de F7.",
+      "duration": 6.5,
+      "sessions": [],
+      "source": "Guide corrigé · page 16",
+      "file": "videos/F8.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "Dos et bassin au dossier, talons posés. Apprends les butées sur place.",
+          "breath": "",
+          "image": "etapes/F8/1.webp"
+        },
+        {
+          "time": 0.11,
+          "at": 0.48,
+          "label": "Descente",
+          "text": "Descends le long des rails en gardant le dos soutenu.",
+          "breath": "Inspire",
+          "image": "etapes/F8/2.webp"
+        },
+        {
+          "time": 0.55,
+          "at": 0.97,
+          "label": "Remontée",
+          "text": "Repousse la plateforme sans perdre tes appuis.",
+          "breath": "Souffle",
+          "image": "etapes/F8/3.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/F8.png",
+        "width": 1536,
+        "height": 1024,
+        "layout": "pair",
+        "step": 1,
+        "action": "Descente",
+        "tip": "Repère le déplacement du dossier le long des rails. Les pieds restent à plat sur la plateforme.",
+        "source": "ImageGen · illustration IA"
+      }
+    },
+    {
+      "id": "F9",
+      "title": "Rowing avec appui poitrine",
+      "group": "Dos",
+      "camera": [
+        0.234,
+        0.758,
+        1.942,
+        30,
+        11
+      ],
+      "action": "Tire les coudes vers l’arrière, poitrine contre le support.",
+      "back": "Raccompagne les poignées sans quitter l’appui.",
+      "focus": "Thorax en appui",
+      "setup": "Place le thorax contre le support en atteignant les poignées.",
+      "description": "Ramène les coudes en arrière, puis tends progressivement les bras.",
+      "error": "Thorax qui décolle",
+      "fix": "Allège et garde le contact.",
+      "duration": 6.5,
+      "sessions": [
+        "B"
+      ],
+      "source": "Guide corrigé · page 17",
+      "file": "videos/F9.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "Place le thorax contre le support en atteignant les poignées.",
+          "breath": "",
+          "image": "etapes/F9/1.webp"
+        },
+        {
+          "time": 0.11,
+          "at": 0.48,
+          "label": "Tirage",
+          "text": "Tire les coudes vers l’arrière, poitrine contre le support.",
+          "breath": "Souffle",
+          "image": "etapes/F9/2.webp"
+        },
+        {
+          "time": 0.55,
+          "at": 0.97,
+          "label": "Retour",
+          "text": "Raccompagne les poignées sans quitter l’appui.",
+          "breath": "Inspire",
+          "image": "etapes/F9/3.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/F9.png",
+        "width": 1536,
+        "height": 1024,
+        "layout": "pair",
+        "step": 1,
+        "action": "Tirage",
+        "tip": "Les coudes reculent le long des côtes. La poitrine reste en appui sur le coussin.",
+        "source": "ImageGen · illustration IA"
+      }
+    },
+    {
+      "id": "F10",
+      "title": "Développé incliné aux poulies",
+      "group": "Pectoraux",
+      "camera": [
+        -0.18,
+        0.834,
+        2.19,
+        42,
+        19
+      ],
+      "action": "Pousse les deux poignées vers le haut et l’avant.",
+      "back": "Reviens des deux côtés ensemble.",
+      "focus": "Trajet symétrique",
+      "setup": "Fais valider le banc et les deux poulies symétriques.",
+      "description": "Pousse vers l’avant et le haut puis reviens des deux côtés ensemble.",
+      "error": "Trajets différents",
+      "fix": "Arrête et revois l’installation, sinon choisis F2.",
+      "duration": 6.5,
+      "sessions": [],
+      "source": "Guide corrigé · page 18",
+      "file": "videos/F10.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "Fais valider le banc et les deux poulies symétriques.",
+          "breath": "",
+          "image": "etapes/F10/1.webp"
+        },
+        {
+          "time": 0.11,
+          "at": 0.48,
+          "label": "Poussée",
+          "text": "Pousse les deux poignées vers le haut et l’avant.",
+          "breath": "Souffle",
+          "image": "etapes/F10/2.webp"
+        },
+        {
+          "time": 0.55,
+          "at": 0.97,
+          "label": "Retour",
+          "text": "Reviens des deux côtés ensemble.",
+          "breath": "Inspire",
+          "image": "etapes/F10/3.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/F10.png",
+        "width": 1122,
+        "height": 1402,
+        "layout": "stack",
+        "step": 1,
+        "action": "Poussée",
+        "tip": "Les deux mains montent ensemble au-dessus du haut de la poitrine. Les pieds restent au sol.",
+        "source": "ImageGen · illustration IA"
+      }
+    },
+    {
+      "id": "F11",
+      "title": "Hip thrust machine",
+      "group": "Fessiers",
+      "camera": [
+        0.036,
+        0.506,
+        1.52,
+        10,
+        12
+      ],
+      "action": "Soulève le bassin jusqu’à aligner le tronc et les cuisses.",
+      "back": "Redescends lentement en gardant les pieds posés.",
+      "focus": "Hanches alignées",
+      "setup": "Coussin au pli des hanches selon la notice, pieds stables.",
+      "description": "Monte jusqu’à aligner tronc et cuisses puis redescends lentement.",
+      "error": "Dos qui se cambre en haut",
+      "fix": "Arrête la montée plus tôt.",
+      "duration": 6.5,
+      "sessions": [],
+      "source": "Guide corrigé · page 19",
+      "file": "videos/F11.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "Coussin au pli des hanches selon la notice, pieds stables.",
+          "breath": "",
+          "image": "etapes/F11/1.webp"
+        },
+        {
+          "time": 0.11,
+          "at": 0.48,
+          "label": "Montée",
+          "text": "Soulève le bassin jusqu’à aligner le tronc et les cuisses.",
+          "breath": "Souffle",
+          "image": "etapes/F11/2.webp"
+        },
+        {
+          "time": 0.55,
+          "at": 0.97,
+          "label": "Retour",
+          "text": "Redescends lentement en gardant les pieds posés.",
+          "breath": "Inspire",
+          "image": "etapes/F11/3.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/F11.png",
+        "width": 1122,
+        "height": 1402,
+        "layout": "stack",
+        "step": 1,
+        "action": "Montée",
+        "tip": "Suis la montée du bassin. En haut, les épaules, les hanches et les genoux forment une ligne.",
+        "source": "ImageGen · illustration IA"
+      }
+    },
+    {
+      "id": "F12",
+      "title": "Curl à la poulie basse",
+      "group": "Biceps et brachial",
+      "camera": [
+        0.327,
+        0.925,
+        2.12,
+        23,
+        9
+      ],
+      "action": "Plie les coudes, poignets dans l’axe des avant-bras.",
+      "back": "Abaisse la barre sans basculer le buste.",
+      "focus": "Coude fixe",
+      "setup": "Poulie basse, coudes au buste, poignets alignés.",
+      "description": "Plie les coudes puis accompagne la descente.",
+      "error": "Buste qui part en arrière",
+      "fix": "Allège et garde les coudes fixes.",
+      "duration": 6.5,
+      "sessions": [
+        "B"
+      ],
+      "source": "Guide corrigé · page 20",
+      "file": "videos/F12.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "Poulie basse, coudes au buste, poignets alignés.",
+          "breath": "",
+          "image": "etapes/F12/1.webp"
+        },
+        {
+          "time": 0.11,
+          "at": 0.48,
+          "label": "Flexion",
+          "text": "Plie les coudes, poignets dans l’axe des avant-bras.",
+          "breath": "Souffle",
+          "image": "etapes/F12/2.webp"
+        },
+        {
+          "time": 0.55,
+          "at": 0.97,
+          "label": "Retour",
+          "text": "Abaisse la barre sans basculer le buste.",
+          "breath": "Inspire",
+          "image": "etapes/F12/3.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/F12.png",
+        "width": 1536,
+        "height": 1024,
+        "layout": "pair",
+        "step": 1,
+        "action": "Flexion",
+        "tip": "Observe les avant-bras se replier. Les coudes restent près des côtes.",
+        "source": "ImageGen · illustration IA"
+      }
+    },
+    {
+      "id": "F13",
+      "title": "Triceps à la corde",
+      "group": "Triceps",
+      "camera": [
+        0.34,
+        1.026,
+        2.486,
+        25,
+        11
+      ],
+      "action": "Tends les coudes sans les claquer.",
+      "back": "Laisse remonter la corde sans avancer les bras.",
+      "focus": "Coude fixe",
+      "setup": "Poulie haute, épaules relâchées, bras près du buste.",
+      "description": "Déplie les coudes sans les claquer puis laisse remonter la corde.",
+      "error": "Tu pousses avec le buste",
+      "fix": "Réduis la charge.",
+      "duration": 6.5,
+      "sessions": [
+        "B"
+      ],
+      "source": "Guide corrigé · page 21",
+      "file": "videos/F13.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "Poulie haute, épaules relâchées, bras près du buste.",
+          "breath": "",
+          "image": "etapes/F13/1.webp"
+        },
+        {
+          "time": 0.11,
+          "at": 0.48,
+          "label": "Extension",
+          "text": "Tends les coudes sans les claquer.",
+          "breath": "Souffle",
+          "image": "etapes/F13/2.webp"
+        },
+        {
+          "time": 0.55,
+          "at": 0.97,
+          "label": "Retour",
+          "text": "Laisse remonter la corde sans avancer les bras.",
+          "breath": "Inspire",
+          "image": "etapes/F13/3.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/F13.png",
+        "width": 1536,
+        "height": 1024,
+        "layout": "pair",
+        "step": 1,
+        "action": "Extension",
+        "tip": "Suis la corde vers les cuisses. Les avant-bras bougent, les coudes restent près du buste.",
+        "source": "ImageGen · illustration IA"
+      }
+    },
+    {
+      "id": "F14",
+      "title": "Rowing assis à la poulie",
+      "group": "Dos",
+      "camera": [
+        0.045,
+        0.71,
+        1.998,
+        13,
+        13
+      ],
+      "action": "Tire la poignée vers le ventre, buste stable.",
+      "back": "Laisse les bras se tendre en contrôlant le retour.",
+      "focus": "Coude guidé",
+      "setup": "Pieds en appui, genoux souples, tronc stable.",
+      "description": "Tire vers le ventre puis accompagne le retour sans t’enrouler.",
+      "error": "Tu te penches en arrière",
+      "fix": "Allège et garde le tronc stable.",
+      "duration": 6.5,
+      "sessions": [
+        "C"
+      ],
+      "source": "Guide corrigé · page 22",
+      "file": "videos/F14.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "Pieds en appui, genoux souples, tronc stable.",
+          "breath": "",
+          "image": "etapes/F14/1.webp"
+        },
+        {
+          "time": 0.11,
+          "at": 0.48,
+          "label": "Tirage",
+          "text": "Tire la poignée vers le ventre, buste stable.",
+          "breath": "Souffle",
+          "image": "etapes/F14/2.webp"
+        },
+        {
+          "time": 0.55,
+          "at": 0.97,
+          "label": "Retour",
+          "text": "Laisse les bras se tendre en contrôlant le retour.",
+          "breath": "Inspire",
+          "image": "etapes/F14/3.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/F14.png",
+        "width": 1122,
+        "height": 1402,
+        "layout": "stack",
+        "step": 1,
+        "action": "Tirage",
+        "tip": "La poignée se rapproche du ventre. Le buste garde la même inclinaison.",
+        "source": "ImageGen · illustration IA"
+      }
+    },
+    {
+      "id": "F15",
+      "title": "Développé épaules machine",
+      "group": "Épaules et triceps",
+      "camera": [
+        0,
+        0.935,
+        2.32,
+        53,
+        9
+      ],
+      "action": "Pousse vers le haut sans cambrer le dos.",
+      "back": "Redescends à une hauteur confortable.",
+      "focus": "Épaule stable",
+      "setup": "Dos soutenu, poignées près des épaules.",
+      "description": "Pousse vers le haut puis reviens à une hauteur confortable.",
+      "error": "Tu cambres",
+      "fix": "Termine la série et revois le réglage avant un nouvel essai.",
+      "duration": 6.5,
+      "sessions": [
+        "C"
+      ],
+      "source": "Guide corrigé · page 23",
+      "file": "videos/F15.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "Dos soutenu, poignées près des épaules.",
+          "breath": "",
+          "image": "etapes/F15/1.webp"
+        },
+        {
+          "time": 0.11,
+          "at": 0.48,
+          "label": "Poussée",
+          "text": "Pousse vers le haut sans cambrer le dos.",
+          "breath": "Souffle",
+          "image": "etapes/F15/2.webp"
+        },
+        {
+          "time": 0.55,
+          "at": 0.97,
+          "label": "Retour",
+          "text": "Redescends à une hauteur confortable.",
+          "breath": "Inspire",
+          "image": "etapes/F15/3.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/F15.png",
+        "width": 1536,
+        "height": 1024,
+        "layout": "pair",
+        "step": 1,
+        "action": "Poussée",
+        "tip": "Les poignées partent près des épaules et montent au-dessus de la tête. Le dos reste soutenu.",
+        "source": "ImageGen · illustration IA"
+      }
+    },
+    {
+      "id": "F16",
+      "title": "Écarté aux poulies",
+      "group": "Pectoraux",
+      "camera": [
+        0,
+        0.94,
+        2.29,
+        72,
+        21
+      ],
+      "action": "Rapproche les mains devant toi en gardant les coudes souples.",
+      "back": "Ouvre les bras sans chercher à passer derrière le buste.",
+      "focus": "Angle constant",
+      "setup": "Appuis stables, coudes souples, hauteur de poulie vérifiée.",
+      "description": "Rapproche les bras devant toi puis ouvre en gardant le même angle de coude.",
+      "error": "Bras loin derrière le buste",
+      "fix": "Limite l’ouverture.",
+      "duration": 6.5,
+      "sessions": [],
+      "source": "Guide corrigé · page 24",
+      "file": "videos/F16.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "Appuis stables, coudes souples, hauteur de poulie vérifiée.",
+          "breath": "",
+          "image": "etapes/F16/1.webp"
+        },
+        {
+          "time": 0.11,
+          "at": 0.48,
+          "label": "Fermeture",
+          "text": "Rapproche les mains devant toi en gardant les coudes souples.",
+          "breath": "Souffle",
+          "image": "etapes/F16/2.webp"
+        },
+        {
+          "time": 0.55,
+          "at": 0.97,
+          "label": "Retour",
+          "text": "Ouvre les bras sans chercher à passer derrière le buste.",
+          "breath": "Inspire",
+          "image": "etapes/F16/3.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/F16.png",
+        "width": 1536,
+        "height": 1024,
+        "layout": "pair",
+        "step": 1,
+        "action": "Fermeture",
+        "tip": "Les mains décrivent deux arcs vers le centre de la poitrine. Garde une légère flexion des coudes.",
+        "source": "ImageGen · illustration IA"
+      }
+    },
+    {
+      "id": "F17",
+      "title": "Rameur",
+      "group": "Coordination du corps entier",
+      "camera": [
+        0.151,
+        0.66,
+        2.11,
+        7,
+        10
+      ],
+      "action": "Pousse avec les jambes.",
+      "back": "Reviens avec contrôle.",
+      "focus": "Coude",
+      "setup": "Cale-pieds ajustés, résistance permettant un geste fluide.",
+      "description": "Pousse avec les jambes, ouvre le buste, puis tire avec les bras. Retour dans l’ordre inverse.",
+      "error": "Poignée qui monte au cou",
+      "fix": "Vise les côtes basses. Revois les six temps au ralenti.",
+      "duration": 10,
+      "sessions": [],
+      "source": "Guide corrigé · page 25",
+      "file": "videos/F17.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "Cale-pieds ajustés, résistance permettant un geste fluide.",
+          "breath": "",
+          "image": "etapes/F17/1.webp"
+        },
+        {
+          "time": 0.08,
+          "at": 0.25,
+          "label": "1 · Jambes",
+          "text": "Pousse sur les pieds, bras encore tendus.",
+          "breath": "",
+          "image": "etapes/F17/2.webp"
+        },
+        {
+          "time": 0.26,
+          "at": 0.375,
+          "label": "2 · Buste",
+          "text": "Ouvre le buste à partir des hanches.",
+          "breath": "",
+          "image": "etapes/F17/3.webp"
+        },
+        {
+          "time": 0.38,
+          "at": 0.505,
+          "label": "3 · Bras",
+          "text": "Ramène la poignée vers les côtes basses.",
+          "breath": "",
+          "image": "etapes/F17/4.webp"
+        },
+        {
+          "time": 0.545,
+          "at": 0.659,
+          "label": "4 · Bras",
+          "text": "Tends les bras pour éloigner la poignée.",
+          "breath": "",
+          "image": "etapes/F17/5.webp"
+        },
+        {
+          "time": 0.67,
+          "at": 0.79,
+          "label": "5 · Buste",
+          "text": "Bascule vers l’avant à partir des hanches.",
+          "breath": "",
+          "image": "etapes/F17/6.webp"
+        },
+        {
+          "time": 0.795,
+          "at": 0.987,
+          "label": "6 · Genoux",
+          "text": "Replie les genoux après le passage des mains.",
+          "breath": "",
+          "image": "etapes/F17/7.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/F17.png",
+        "width": 1122,
+        "height": 1402,
+        "layout": "stack",
+        "step": 3,
+        "action": "Arrivée",
+        "tip": "À l’aller, pousse avec les jambes, ouvre le buste puis tire avec les bras. Inverse cet ordre au retour.",
+        "source": "ImageGen · illustration IA"
+      }
+    },
+    {
+      "id": "F18",
+      "title": "Leg extension",
+      "group": "Quadriceps",
+      "camera": [
+        0.35,
+        0.783,
+        1.88,
+        9,
+        9
+      ],
+      "action": "Tends les genoux en soulevant le rouleau.",
+      "back": "Redescends lentement sans laisser tomber la charge.",
+      "focus": "Axe du genou",
+      "setup": "Pivots face aux genoux, rouleau devant le bas des tibias.",
+      "description": "Tends les genoux puis contrôle la descente.",
+      "error": "Tu donnes un coup de pied",
+      "fix": "Allège et ralentis. Ne remplace jamais F4.",
+      "duration": 6.5,
+      "sessions": [],
+      "source": "Guide corrigé · page 26",
+      "file": "videos/F18.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "Pivots face aux genoux, rouleau devant le bas des tibias.",
+          "breath": "",
+          "image": "etapes/F18/1.webp"
+        },
+        {
+          "time": 0.11,
+          "at": 0.48,
+          "label": "Extension",
+          "text": "Tends les genoux en soulevant le rouleau.",
+          "breath": "Souffle",
+          "image": "etapes/F18/2.webp"
+        },
+        {
+          "time": 0.55,
+          "at": 0.97,
+          "label": "Retour",
+          "text": "Redescends lentement sans laisser tomber la charge.",
+          "breath": "Inspire",
+          "image": "etapes/F18/3.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/F18.png",
+        "width": 1122,
+        "height": 1402,
+        "layout": "stack",
+        "step": 1,
+        "action": "Extension",
+        "tip": "Le rouleau repose devant les tibias. Il monte avec les pieds pendant que les cuisses restent posées.",
+        "source": "ImageGen · illustration IA"
+      }
+    },
+    {
+      "id": "F19",
+      "title": "Crunch à la poulie haute",
+      "group": "Abdominaux",
+      "camera": [
+        0.188,
+        1.06,
+        2.645,
+        7,
+        9
+      ],
+      "action": "Enroule doucement le tronc, côtes vers le bassin.",
+      "back": "Déroule le tronc en gardant la corde près de la tête.",
+      "focus": "Tronc en flexion",
+      "setup": "À genoux, corde près de la tête, charge légère.",
+      "description": "Enroule le tronc pour rapprocher les côtes du bassin puis reviens lentement.",
+      "error": "Seuls les bras bougent",
+      "fix": "Garde la corde près de la tête et fais vérifier le geste.",
+      "duration": 6.5,
+      "sessions": [],
+      "source": "Guide corrigé · page 27",
+      "file": "videos/F19.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "À genoux, corde près de la tête, charge légère.",
+          "breath": "",
+          "image": "etapes/F19/1.webp"
+        },
+        {
+          "time": 0.11,
+          "at": 0.48,
+          "label": "Flexion",
+          "text": "Enroule doucement le tronc, côtes vers le bassin.",
+          "breath": "Souffle",
+          "image": "etapes/F19/2.webp"
+        },
+        {
+          "time": 0.55,
+          "at": 0.97,
+          "label": "Retour",
+          "text": "Déroule le tronc en gardant la corde près de la tête.",
+          "breath": "Inspire",
+          "image": "etapes/F19/3.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/F19.png",
+        "width": 1536,
+        "height": 1024,
+        "layout": "pair",
+        "step": 1,
+        "action": "Flexion",
+        "tip": "Observe les côtes se rapprocher du bassin. Les mains restent près des tempes.",
+        "source": "ImageGen · illustration IA"
+      }
+    },
+    {
+      "id": "R1",
+      "title": "Rear Kick machine",
+      "group": "Fessiers",
+      "camera": [
+        0.015,
+        0.886,
+        2.15,
+        -18,
+        11
+      ],
+      "action": "Pousse la plateforme vers l’arrière sans tourner le bassin.",
+      "back": "Ramène la jambe avec contrôle.",
+      "focus": "Bassin de face",
+      "setup": "Fais montrer les appuis. Pose le pied de travail sur la plateforme mobile.",
+      "description": "Pousse vers l’arrière, reviens lentement, puis change de jambe.",
+      "error": "Bassin qui tourne ou dos qui se creuse",
+      "fix": "Raccourcis le trajet. Fais les deux côtés avant de valider la série.",
+      "duration": 12,
+      "sessions": [
+        "B"
+      ],
+      "source": "Adaptation personnelle · Rear Kick",
+      "file": "videos/R1.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "Fais montrer les appuis. Pose le pied de travail sur la plateforme mobile.",
+          "breath": "",
+          "image": "etapes/R1/1.webp"
+        },
+        {
+          "time": 0.055,
+          "at": 0.245,
+          "label": "Jambe droite",
+          "text": "Pousse la plateforme vers l’arrière sans tourner le bassin.",
+          "breath": "Souffle",
+          "image": "etapes/R1/2.webp"
+        },
+        {
+          "time": 0.275,
+          "at": 0.474,
+          "label": "Retour",
+          "text": "Ramène la jambe avec contrôle.",
+          "breath": "Inspire",
+          "image": "etapes/R1/3.webp"
+        },
+        {
+          "time": 0.48,
+          "at": 0.5,
+          "label": "Autre côté",
+          "text": "Reprends tes appuis avant de changer de côté.",
+          "breath": "",
+          "image": "etapes/R1/4.webp"
+        },
+        {
+          "time": 0.555,
+          "at": 0.747,
+          "label": "Jambe gauche",
+          "text": "Pousse la plateforme vers l’arrière sans tourner le bassin.",
+          "breath": "Souffle",
+          "image": "etapes/R1/5.webp"
+        },
+        {
+          "time": 0.775,
+          "at": 0.982,
+          "label": "Retour",
+          "text": "Ramène la jambe avec contrôle.",
+          "breath": "Inspire",
+          "image": "etapes/R1/6.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/R1.png",
+        "width": 1536,
+        "height": 1024,
+        "layout": "pair",
+        "step": 1,
+        "action": "Poussée",
+        "tip": "Suis le pied qui repousse la plateforme vers l’arrière. Garde le bassin face au support.",
+        "source": "ImageGen · illustration IA"
+      }
+    },
+    {
+      "id": "M1",
+      "title": "Mollets avec appui",
+      "group": "Mollets",
+      "camera": [
+        0.18,
+        0.97,
+        2.183,
+        10,
+        7
+      ],
+      "action": "Soulève les talons ensemble, mains sur l’appui.",
+      "back": "Repose les talons doucement, sans rebond.",
+      "focus": "Talons",
+      "setup": "Debout sur sol plat, mains sur un support fixe, pieds parallèles.",
+      "description": "Soulève les deux talons ensemble puis repose-les lentement.",
+      "error": "Tu rebondis ou te déséquilibres",
+      "fix": "Ralentis, garde l’appui et réduis la hauteur.",
+      "duration": 6.5,
+      "sessions": [
+        "A",
+        "C"
+      ],
+      "source": "NHS · Calf raises",
+      "file": "videos/M1.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "Debout sur sol plat, mains sur un support fixe, pieds parallèles.",
+          "breath": "",
+          "image": "etapes/M1/1.webp"
+        },
+        {
+          "time": 0.11,
+          "at": 0.48,
+          "label": "Montée",
+          "text": "Soulève les talons ensemble, mains sur l’appui.",
+          "breath": "Souffle",
+          "image": "etapes/M1/2.webp"
+        },
+        {
+          "time": 0.55,
+          "at": 0.97,
+          "label": "Retour",
+          "text": "Repose les talons doucement, sans rebond.",
+          "breath": "Inspire",
+          "image": "etapes/M1/3.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/M1.png",
+        "width": 1536,
+        "height": 1024,
+        "layout": "pair",
+        "step": 1,
+        "action": "Montée",
+        "tip": "Regarde les deux talons quitter le sol ensemble. Les mains aident à garder l’équilibre.",
+        "source": "ImageGen · illustration IA"
+      }
+    },
+    {
+      "id": "M2",
+      "title": "Mollets avec haltères",
+      "group": "Mollets",
+      "camera": [
+        0,
+        0.97,
+        2.22,
+        38,
+        9
+      ],
+      "action": "Monte sur l’avant des pieds en gardant les bras relâchés.",
+      "back": "Repose doucement les talons et garde ton équilibre.",
+      "focus": "Talons",
+      "setup": "Après maîtrise de M1, debout, un haltère léger dans chaque main, bras le long du corps.",
+      "description": "Monte sur l’avant des pieds sans élan puis redescends doucement.",
+      "error": "Équilibre incertain",
+      "fix": "Repose les haltères et reviens à M1 avec appui.",
+      "duration": 6.5,
+      "sessions": [],
+      "source": "Mayo Clinic · Calf raise with dumbbell",
+      "file": "videos/M2.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "Après maîtrise de M1, debout, un haltère léger dans chaque main, bras le long du corps.",
+          "breath": "",
+          "image": "etapes/M2/1.webp"
+        },
+        {
+          "time": 0.11,
+          "at": 0.48,
+          "label": "Montée",
+          "text": "Monte sur l’avant des pieds en gardant les bras relâchés.",
+          "breath": "Souffle",
+          "image": "etapes/M2/2.webp"
+        },
+        {
+          "time": 0.55,
+          "at": 0.97,
+          "label": "Retour",
+          "text": "Repose doucement les talons et garde ton équilibre.",
+          "breath": "Inspire",
+          "image": "etapes/M2/3.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/M2.png",
+        "width": 1536,
+        "height": 1024,
+        "layout": "pair",
+        "step": 1,
+        "action": "Montée",
+        "tip": "Les talons montent ensemble. Les haltères restent le long du corps, sans balancer.",
+        "source": "ImageGen · illustration IA"
+      }
+    },
+    {
+      "id": "G1",
+      "title": "Gainage croisé",
+      "group": "Tronc et stabilité du bassin",
+      "camera": [
+        0.025,
+        0.445,
+        2.123,
+        -25,
+        19
+      ],
+      "action": "Allonge le bras et la jambe opposée sans creuser le dos.",
+      "back": "Ramène la main et le genou au sol.",
+      "focus": "Bassin horizontal",
+      "setup": "À quatre pattes, mains sous les épaules, genoux sous les hanches, dos stable.",
+      "description": "Allonge bras droit et jambe gauche. Respire, reviens au centre et inverse la diagonale.",
+      "error": "Bassin qui tourne",
+      "fix": "Vise moins haut ou commence par un seul membre à la fois.",
+      "duration": 12,
+      "sessions": [
+        "B"
+      ],
+      "source": "ACE · Bird-dog",
+      "file": "videos/G1.mp4",
+      "status": "illustration_3d_a_relire",
+      "steps": [
+        {
+          "time": 0,
+          "at": 0,
+          "label": "Départ",
+          "text": "À quatre pattes, mains sous les épaules, genoux sous les hanches, dos stable.",
+          "breath": "",
+          "image": "etapes/G1/1.webp"
+        },
+        {
+          "time": 0.055,
+          "at": 0.245,
+          "label": "Bras droit et jambe gauche",
+          "text": "Allonge le bras et la jambe opposée sans creuser le dos.",
+          "breath": "Respire librement",
+          "image": "etapes/G1/2.webp"
+        },
+        {
+          "time": 0.275,
+          "at": 0.474,
+          "label": "Retour",
+          "text": "Ramène la main et le genou au sol.",
+          "breath": "Respire librement",
+          "image": "etapes/G1/3.webp"
+        },
+        {
+          "time": 0.48,
+          "at": 0.5,
+          "label": "Autre côté",
+          "text": "Reprends tes appuis avant de changer de côté.",
+          "breath": "",
+          "image": "etapes/G1/4.webp"
+        },
+        {
+          "time": 0.555,
+          "at": 0.747,
+          "label": "Bras gauche et jambe droite",
+          "text": "Allonge le bras et la jambe opposée sans creuser le dos.",
+          "breath": "Respire librement",
+          "image": "etapes/G1/5.webp"
+        },
+        {
+          "time": 0.775,
+          "at": 0.982,
+          "label": "Retour",
+          "text": "Ramène la main et le genou au sol.",
+          "breath": "Respire librement",
+          "image": "etapes/G1/6.webp"
+        }
+      ],
+      "photo": {
+        "file": "photos/G1.png",
+        "width": 1122,
+        "height": 1402,
+        "layout": "stack",
+        "step": 1,
+        "action": "Extension",
+        "tip": "Tends le bras droit et la jambe gauche. Garde la main gauche et le genou droit au sol, puis inverse les côtés.",
+        "source": "ImageGen · illustration IA"
+      }
+    }
+  ],
+  "visualRevision": 3
+}

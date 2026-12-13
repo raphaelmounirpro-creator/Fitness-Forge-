@@ -1,0 +1,9 @@
+<resources>
+    <string name="home">Accueil</string>
+    <string name="library">Exercices</string>
+    <string name="progress">Progrès</string>
+    <string name="loading">Ouverture de Fitness Forge…</string>
+    <string name="problem">Impossible de lire les données locales. Elles sont conservées.</string>
+    <string name="writeFail">Échec de l’enregistrement local. Réessaie avant de quitter.</string>
+    <string name="retry">Réessayer</string>
+</resources>

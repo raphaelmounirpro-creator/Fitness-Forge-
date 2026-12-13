@@ -1,0 +1,23 @@
+<resources>
+    <string name="exercises_pause">Pause</string>
+    <string name="exercises_play">Lire</string>
+    <string name="exercises_slow">Ralenti × 0,5</string>
+    <string name="exercises_normal">Vitesse × 1</string>
+    <string name="exercises_title">Exercices</string>
+    <string name="exercises_search">Exercice ou muscle</string>
+    <string name="exercises_empty">Aucun exercice correspondant.</string>
+    <string name="exercises_guide">Le geste pas à pas</string>
+    <string name="exercises_fix">Point de contrôle</string>
+    <string name="exercises_note">Vues générées par IA sur du matériel générique. Fais vérifier le geste et tes appuis en salle.</string>
+    <string name="exercises_original">Extrait du guide corrigé</string>
+    <string name="exercises_start">Départ</string>
+    <string name="exercises_compare">Comparer</string>
+    <string name="exercises_watch">Voir le mouvement en 3D</string>
+    <string name="exercises_photo">Revenir aux photos</string>
+    <string name="exercises_loading">Lire le clip</string>
+    <string name="exercises_close">Fermer la fiche</string>
+    <string name="exercises_explain">%1$s · %2$s</string>
+    <string name="exercises_replay">Revoir le clip</string>
+    <string name="exercises_open">Démonstration</string>
+    <string name="exercises_videoFail">Lecture indisponible. Les positions et les étapes restent accessibles.</string>
+</resources>

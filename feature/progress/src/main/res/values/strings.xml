@@ -1,0 +1,28 @@
+<resources>
+    <string name="progress_progress">Progression</string>
+    <string name="progress_recent">7 derniers jours</string>
+    <plurals name="progress_sessions">
+        <item quantity="one">%1$d séance terminée</item>
+        <item quantity="other">%1$d séances terminées</item>
+    </plurals>
+    <plurals name="progress_sets">
+        <item quantity="one">%1$d série</item>
+        <item quantity="other">%1$d séries</item>
+    </plurals>
+    <string name="progress_counts">%1$s · %2$d min de cardio</string>
+    <string name="progress_direct">Séries par groupe</string>
+    <string name="progress_description">Une série peut cibler plusieurs groupes. Les muscles qui assistent le mouvement ne sont pas inclus.</string>
+    <string name="progress_journal">Journal</string>
+    <string name="progress_empty">Tes séances terminées apparaîtront ici.</string>
+    <string name="progress_line">Séance %1$s · %2$s</string>
+    <string name="progress_volume">%1$s · %2$d min actives</string>
+    <string name="progress_detail">Détail</string>
+    <string name="progress_perSide">par côté</string>
+    <string name="progress_seconds">s</string>
+    <string name="progress_reps">rép.</string>
+    <string name="progress_rir">RIR %1$s</string>
+    <string name="progress_cardio">%1$s min de cardio</string>
+    <string name="progress_date">dd/MM/yyyy</string>
+    <string name="progress_moves">Séries enregistrées</string>
+    <string name="progress_per">%1$s %2$s</string>
+</resources>

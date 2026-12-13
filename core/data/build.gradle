@@ -1,0 +1,9 @@
+apply from: rootProject.file('build-logic/android.gradle')
+apply plugin: 'com.google.devtools.ksp'
+ksp { arg("room.schemaLocation", "$projectDir/schemas") }
+dependencies {
+    implementation "androidx.collection:collection:1.5.0"
+    implementation libs.room
+    implementation libs.roomKtx
+    ksp libs.roomCompiler
+}

@@ -1,0 +1,27 @@
+if (project.path != ':app') apply plugin: 'com.android.library'
+apply plugin: 'org.jetbrains.kotlin.android'
+def visual = project.name != 'data'
+if (visual) apply plugin: 'org.jetbrains.kotlin.plugin.compose'
+android {
+    namespace = "be.fitnessforge.${project.name}"
+    compileSdk = 36
+    defaultConfig { minSdk = 26 }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    buildFeatures { compose = visual }
+}
+kotlin { jvmToolchain(17) }
+dependencies {
+    implementation project(':core:domain')
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1'
+    if (visual) {
+        implementation libs.runtime
+        implementation libs.activity
+        implementation platform(libs.bom)
+        implementation libs.material
+        implementation libs.icons
+        if (project.name != 'designsystem') implementation project(':core:designsystem')
+    }
+}

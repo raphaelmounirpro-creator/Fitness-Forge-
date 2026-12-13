@@ -1,0 +1,30 @@
+plugins { alias(libs.plugins.android) }
+apply from: rootProject.file('build-logic/android.gradle')
+android {
+    defaultConfig {
+        applicationId = 'be.moncoachsport'
+        targetSdk = 36
+        versionCode = 17
+        versionName = '2.0.0-alpha02'
+        testInstrumentationRunner = 'androidx.test.runner.AndroidJUnitRunner'
+    }
+    buildTypes {
+        debug { applicationIdSuffix = '.forge.dev' }
+    }
+}
+// The pilot must never upgrade Mon Coach Sport before the migration is verified.
+androidComponents { beforeVariants(selector().withBuildType("release")) { it.enable = false } }
+dependencies {
+    implementation project(':core:data')
+    implementation project(':feature:home')
+    implementation project(':feature:workout')
+    implementation project(':feature:exercises')
+    implementation project(':feature:progress')
+    implementation libs.activity
+    implementation libs.viewmodel
+    implementation libs.runtime
+    androidTestImplementation platform(libs.bom)
+    androidTestImplementation libs.composeTest
+    androidTestImplementation libs.androidTest
+    debugImplementation libs.testManifest
+}

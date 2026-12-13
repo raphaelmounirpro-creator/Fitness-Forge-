@@ -1,0 +1,20 @@
+<resources>
+    <string name="designsystem_back">Retour</string>
+    <string name="designsystem_reps">rép.</string>
+    <string name="designsystem_seconds">s</string>
+    <string name="designsystem_limbs">par côté</string>
+    <string name="designsystem_inclined">Planche inclinée</string>
+    <string name="designsystem_optional">Facultatif</string>
+    <string name="designsystem_skip">Passé</string>
+    <string name="designsystem_done">Validé</string>
+    <string name="designsystem_loadside">kg par côté</string>
+    <string name="designsystem_dumbbell">kg par haltère</string>
+    <string name="designsystem_total">kg au total</string>
+    <string name="designsystem_body">Poids du corps</string>
+    <string name="designsystem_rest">Repos %1$s s</string>
+    <string name="designsystem_setline">%1$d × %2$d–%3$d %4$s</string>
+    <string name="designsystem_summary">%1$d séries · %2$d exercices</string>
+    <string name="designsystem_lists">Liste de la séance</string>
+    <string name="designsystem_session">Séance %1$s</string>
+    <string name="designsystem_week">Semaine %1$d / 8</string>
+</resources>
