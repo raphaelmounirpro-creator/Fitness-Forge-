@@ -1,43 +1,88 @@
-# Fitness Forge · Android et démonstrations
+<h1 align="center">Fitness Forge</h1>
 
-## Application Android 2.0.0-alpha02
+<p align="center"><strong>Trois séances de musculation par semaine, 23 exercices guidés et ton carnet d’entraînement sur Android.</strong><br>Gratuit · En français · Hors ligne · Sans compte ni publicité</p>
 
-[Écran de séance](dist/captures/Seance-alpha02.png) · [Périmètre et limites](docs/parite-v2.md) · [Compilation et tests Android](docs/tests-pilote.md) · [Cahier des charges](Prompt_Fitness_Forge_v2.md)
+<p align="center">
+  <a href="https://github.com/raphaelmounirpro-creator/Fitness-Forge-/raw/refs/heads/apk/Fitness-Forge.apk"><img src="docs/telecharger-apk.svg" width="600" alt="Télécharger l’APK de Fitness Forge pour Android · 23,6 Mo"></a>
+</p>
 
-Le pilote Android propose trois séances par semaine, 23 démonstrations hors ligne et un journal local, sans compte.
+<p align="center">
+  <strong><a href="https://github.com/raphaelmounirpro-creator/Fitness-Forge-/raw/refs/heads/apk/Fitness-Forge.apk">Lien direct · Fitness-Forge.apk</a></strong><br>
+  Android 8 ou plus récent · Version de test 2.0.0-alpha02 · <a href="https://github.com/raphaelmounirpro-creator/Fitness-Forge-/blob/apk/SHA256SUMS.txt">Empreinte SHA-256</a>
+</p>
 
-<img src="dist/captures/Seance-alpha02.png" width="300" alt="Séance B sur Android, squat à levier avec consignes, saisie de la série et minuteur de repos">
+## Installer Fitness Forge
 
-Le dépôt contient les sources et les médias nécessaires à la compilation. Les APK de débogage et les clés de signature restent locaux. Le [modèle de compilation GitHub Actions](docs/ci/android.yml) est fourni à titre de référence et reste inactif.
+Sur ton téléphone Android, touche le bouton orange, puis ouvre **Fitness-Forge.apk** dans **Téléchargements** et choisis **Installer**. Si Android demande une autorisation, vérifie que le fichier provient de ce dépôt avant de poursuivre.
 
-Les [captures de l’émulateur](dist/captures) montrent des données fictives. Les valeurs de charge et le nombre de séries visibles servent à vérifier le fonctionnement.
+**Tes séances restent sur ton téléphone.** Désinstaller cette version efface son journal. Si tu utilises déjà Mon Coach Sport, garde-le pour consulter ton ancien historique. Les deux applications fonctionnent séparément.
 
-La version de test fonctionne à côté de Mon Coach Sport sur Android 8 ou plus récent. Elle ne transfère pas les anciennes séances. Garde l’application d’origine et son historique. Les saisies du pilote restent sur l’appareil et sont perdues en cas de désinstallation.
+<p align="center">
+  <a href="dist/captures/Accueil.png"><img src="dist/captures/Accueil.png" width="31%" alt="Accueil avec les trois séances A, B et C"></a>
+  <a href="dist/captures/Seance-alpha02.png"><img src="dist/captures/Seance-alpha02.png" width="31%" alt="Squat à levier, saisie de la série et minuteur de repos"></a>
+  <a href="dist/captures/Progres.png"><img src="dist/captures/Progres.png" width="31%" alt="Progrès et nombre de séries par groupe musculaire"></a>
+</p>
 
-Choisis une séance A, B ou C, démarre-la puis ouvre « Voir la démonstration » ou « Liste ». Les séries validées et les saisies en cours sont enregistrées localement. Le bouton de retour en séance la met en pause. Le bilan permet de terminer explicitement une séance, même partielle.
+## Ta première séance, pas à pas
 
-Touche un nombre pour le saisir au clavier ou utilise − et +. Les valeurs grisées sont des exemples. Pour confirmer une série, indique la charge utilisée et les répétitions réalisées, ou la durée pour un exercice chronométré. Le RIR correspond aux répétitions que tu aurais encore pu faire. Tu peux laisser ce champ vide. Ouvre « Machine, réglages et notes » pour retrouver tes réglages. Le chrono de repos et la validation restent accessibles en bas de l’écran.
+1. **Choisis ta séance.** Dans **Accueil**, sélectionne A, B ou C. Touche **Échauffement** pour lire les consignes, puis **Démarrer la séance**. L’application te propose la séance suivante après chaque bilan terminé.
+2. **Observe le mouvement.** Touche **Voir la démonstration** pour comparer les deux positions, lire les consignes et regarder la vidéo 3D au ralenti. Si une machine est occupée, **Modifier l’exercice** propose les variantes disponibles avant la première série validée.
+3. **Note ce que tu as fait.** Touche les chiffres ou utilise **−** et **+** pour saisir la charge et les répétitions. Pour la planche, indique la durée en secondes. Les chiffres grisés sont des exemples. Tu peux conserver la position du siège dans **Machine, réglages et notes**.
+4. **Valide ta série.** Le chrono de repos démarre et la série suivante s’affiche. Tu peux retirer 15 secondes, ajouter 30 secondes ou mettre le chrono en pause. **Liste** te permet de revenir à une série pour la corriger.
+5. **Termine ou reprends plus tard.** La flèche de retour met la séance en pause. Tu la retrouveras dans **Accueil**. Pour la clôturer, ouvre **Bilan**, ajoute tes minutes de cardio si nécessaire et touche **Terminer la séance**. Même si tu t’arrêtes avant la fin, les séries validées comptent.
 
-Pour compiler le dépôt, configure JDK 17 et le SDK Android 36. Exécute `.\gradlew.bat :core:domain:test :app:assembleDebug :app:assembleDebugAndroidTest :app:lintDebug` sous Windows ou utilise `./gradlew` avec les mêmes tâches sous Linux. L’APK se trouve dans `app/build/outputs/apk/debug/`. Le lanceur facultatif `forge.bat` sert uniquement au poste de développement équipé du cache hors ligne de Sport.
+> **Que signifie RIR ?** C’est le nombre de répétitions que tu aurais encore pu faire avec une bonne technique. Si tu t’arrêtes à 10 et que tu penses pouvoir en faire encore 2, indique **10 répétitions** et **RIR 2**. En cas de doute, laisse le champ vide.
 
-## Les 23 exercices en photos et en 3D
+## Une semaine avec Fitness Forge
 
-L’édition 3 reprend le style de la presse à cuisses fournie en référence. Tu peux [voir les 23 planches d’un coup d’œil](Fitness_Forge_23_exercices.jpg) ou [ouvrir la galerie cliquable](<Demonstrations/Les 23 exercices.html>) après avoir extrait le dossier complet.
+Le programme de huit semaines fait travailler tout le corps. Tu peux par exemple alterner les séances le lundi, le mercredi et le vendredi.
 
-Ouvre [la visionneuse hors ligne](<Demonstrations/Fitness Forge - Gestes 3D.html>) dans un navigateur avec JavaScript activé. Ce fichier HTML fonctionne seul. Choisis « Comparer » pour voir les deux positions, « Départ » puis le nom du geste pour les isoler, ou « Animation 3D » pour suivre le mouvement et le retour. [Voir un exemple sur la presse à cuisses](Fitness_Forge_Photos.png).
+| Séance | Mouvements principaux | Séries |
+| :---: | --- | :---: |
+| **A** | Presse à cuisses, poussée, tirage vertical et gainage | 12 |
+| **B** | Squat à levier, rowing et travail des hanches. Biceps et triceps en option | 10 à 12 |
+| **C** | Presse à cuisses, tirages et développé pour les épaules | 12 |
 
-Les [23 planches PNG](Demonstrations/photos) contiennent chacune deux positions. La première se lit à gauche ou en haut. Les [23 vidéos MP4](Demonstrations/videos) reprennent les animations 3D muettes et les consignes intégrées de l’édition 2. La [comparaison des deux anciens modèles](Fitness_Forge_Avant_Apres.png) concerne uniquement la 3D.
+Dans **Progrès**, retrouve ton journal et le nombre de séries par groupe musculaire sur les sept derniers jours. Une même série peut compter pour plusieurs groupes. Tu gardes la main sur tes charges, l’application ne les augmente jamais automatiquement.
 
-- [Inventaire et utilisation des 23 démonstrations](docs/demonstrations.md)
-- [Instructions de génération des planches](docs/prompts-photos.md)
-- [Plan d’entraînement A, B et C](Fitness_Forge_3_jours.md)
-- [Prompt Android](Prompt_Fitness_Forge_v2.md)
-- [Catalogue des médias](Demonstrations/catalogue.json)
+[Consulter le programme complet et ses variantes](Fitness_Forge_3_jours.md)
 
-Les planches sont des illustrations générées par IA. Certains détails des appareils et des prises varient entre les vues. Fais vérifier les gestes et les réglages sur place avec un coach. Les démonstrations sont intégrées à l’application Android et restent à relire par un professionnel.
+## Apprendre les 23 exercices
 
-## Contrôles sur PC
+Dans **Exercices**, cherche un mouvement ou un muscle, même en dehors d’une séance. Chaque fiche associe deux positions illustrées, des consignes étape par étape et une animation 3D. Tout est déjà dans l’APK.
 
-- La visionneuse a été testée hors ligne dans Chrome avec Playwright, avec et sans rendu WebGL, de 320 à 1 536 pixels de large. Les tests parcourent les 23 planches et les 46 positions, chaque fiche et ses étapes, la recherche, la navigation, la lecture et les variantes de caméra.
-- Les contrôles automatisés vérifient les distances articulaires et les sauts de trajectoire à 121 instants par mouvement en excluant les coupes de changement de côté. Le contrôle des vidéos décode les 4 128 images avec FFmpeg et vérifie une variation de l’image dans chaque scène. Ces tests portent sur le rendu et le fonctionnement.
-- L’utilisation sur un téléphone, TalkBack, l’intégration Android et la correspondance avec les machines du club restent à vérifier.
+[Voir les 23 exercices en images](Fitness_Forge_23_exercices.jpg) · [Exemple de fiche](dist/captures/Fiche.png) · [Lecture au ralenti](dist/captures/Ralenti.png)
+
+Les images ont été générées par IA sur des machines génériques. Certains détails peuvent différer du matériel de ta salle. Les démonstrations restent à relire par un professionnel. Fais vérifier tes réglages et tes appuis sur place.
+
+<details>
+<summary><strong>Consulter les démonstrations sur ordinateur</strong></summary>
+
+Télécharge [la visionneuse autonome](https://github.com/raphaelmounirpro-creator/Fitness-Forge-/raw/refs/heads/main/Demonstrations/Fitness%20Forge%20-%20Gestes%203D.html) et ouvre le fichier HTML dans un navigateur avec JavaScript activé. Choisis **Comparer** pour afficher les deux positions ou **Animation 3D** pour suivre le geste. Après téléchargement, la visionneuse fonctionne hors ligne.
+
+La [galerie](<Demonstrations/Les 23 exercices.html>) fonctionne avec le dossier complet de démonstrations. Tu peux aussi parcourir les [23 planches PNG](Demonstrations/photos), les [23 clips MP4](Demonstrations/videos) et la [comparaison des deux modèles 3D](Fitness_Forge_Avant_Apres.png).
+
+[Inventaire des démonstrations](docs/demonstrations.md) · [Instructions des planches](docs/prompts-photos.md) · [Catalogue des médias](Demonstrations/catalogue.json)
+
+</details>
+
+<details>
+<summary><strong>Compilation, tests et limites de la version Android</strong></summary>
+
+Le [pilote Android](docs/parite-v2.md) utilise l’identifiant `be.moncoachsport.forge.dev` et une signature de débogage. La branche [apk](https://github.com/raphaelmounirpro-creator/Fitness-Forge-/tree/apk) contient le fichier téléchargeable et son empreinte. Les clés de signature restent hors du dépôt.
+
+Avec JDK 17 et le SDK Android 36, lance cette commande sous Windows. Sous Linux, remplace `.\gradlew.bat` par `./gradlew`.
+
+```powershell
+.\gradlew.bat :core:domain:test :app:assembleDebug :app:assembleDebugAndroidTest :app:lintDebug
+```
+
+L’APK est généré dans `app/build/outputs/apk/debug/`. Le lanceur facultatif `forge.bat` utilise le cache hors ligne de Sport sur le poste de développement. Le [modèle GitHub Actions](docs/ci/android.yml) est inactif.
+
+Les 9 tests JVM et les 4 tests sur émulateur Android 11 ont réussi. Les [captures](dist/captures) utilisent des données fictives. La validation sur téléphone physique et avec TalkBack reste à faire.
+
+La visionneuse a été testée hors ligne dans Chrome avec Playwright, avec et sans WebGL, de 320 à 1 536 pixels de large. Les contrôles portent sur les 46 positions, la navigation, la lecture, les trajectoires et le décodage des 4 128 images vidéo avec FFmpeg.
+
+[Protocole de test](docs/tests-pilote.md) · [Périmètre et limites](docs/parite-v2.md) · [Cahier des charges](Prompt_Fitness_Forge_v2.md)
+
+</details>
